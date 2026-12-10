@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "reliquary:rib_bone",
+    "S": "minecraft:bone",
+    "T": "minecraft:flint"
+  },
+  "pattern": [
+    "PPP",
+    "STS",
+    "PPP"
+  ],
+  "result": {
+    "components": {
+      "reliquary:entity_name": "minecraft:skeleton"
+    },
+    "id": "reliquary:mob_charm_fragment"
+  }
+}

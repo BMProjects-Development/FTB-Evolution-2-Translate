@@ -2,7 +2,7 @@
   "type": "oritech:centrifuge_fluid",
   "fluidInput": {
     "amount": 1000,
-    "ingredient": "oritech:still_sulfuric_acid"
+    "ingredient": "#c:sulfuric_acid"
   },
   "fluidOutputs": [
     {

@@ -1,0 +1,16 @@
+{
+  "type": "ftbevolutioncompanion:fabricating",
+  "ingredients": [
+    { "ingredient": "minecraft:budding_amethyst", "count": 1 },
+    { "ingredient": "#ftb:basic_circuits", "count": 1 }
+  ],
+  "fluids": [
+    { "id": "hephaestus:molten_redstone", "amount": 810 }
+  ],
+  "results": [
+    { "id": "geore:budding_redstone" }
+  ],
+  "ticks": 600,
+  "energy_per_tick": 3333334,
+  "stage": "skyline_unlocked"
+}

@@ -1,0 +1,10 @@
+{
+  "attack": 1.0,
+  "flowerTag": "c:storage_blocks/boron",
+  "particleColor": "#5A6B83",
+  "primaryColor": "#2F3D4E",
+  "secondaryColor": "#1A2330",
+  "tertiaryColor": "#4A5B73",
+  "size": 0.8,
+  "useGlowLayer": true
+}

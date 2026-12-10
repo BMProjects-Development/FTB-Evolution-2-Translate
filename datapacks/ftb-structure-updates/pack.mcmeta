@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Mod structures saved at the current data version",
+    "min_format": [
+      101,
+      0
+    ],
+    "max_format": [
+      101,
+      2147483647
+    ]
+  }
+}

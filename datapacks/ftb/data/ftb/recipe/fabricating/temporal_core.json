@@ -1,0 +1,31 @@
+{
+  "type": "ftbevolutioncompanion:fabricating",
+  "ingredients": [
+    {
+      "ingredient": "ftbarmory:aurichalcum_ingot",
+      "count": 4
+    },
+    {
+      "ingredient": "forcecraft:golden_power_source",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:clock",
+      "count": 1
+    }
+  ],
+  "fluids": [
+    {
+      "id": "justdirethings:time_fluid_source",
+      "amount": 1000
+    }
+  ],
+  "results": [
+    {
+      "id": "ftb:temporal_core"
+    }
+  ],
+  "ticks": 400,
+  "energy_per_tick": 25000,
+  "stage": "skyline3_unlocked"
+}

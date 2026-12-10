@@ -1,0 +1,20 @@
+{
+  "type": "mcjtylib:copy_components",
+  "recipe": {
+    "category": "misc",
+    "key": {
+      "M": "rftoolsbuilder:shape_card_quarry",
+      "d": "minecraft:diamond",
+      "n": "minecraft:nether_star",
+      "s": "ftbmaterials:dimensional_shard_gem"
+    },
+    "pattern": [
+      "sns",
+      "dMd",
+      "sds"
+    ],
+    "result": {
+      "id": "rftoolsbuilder:shape_card_quarry_silk"
+    }
+  }
+}

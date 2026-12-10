@@ -1,0 +1,32 @@
+{
+  "type": "ftbevolutioncompanion:fabricating",
+  "ingredients": [
+    {
+      "ingredient": "minecraft:diamond_pickaxe",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:diamond_shovel",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:redstone",
+      "count": 2
+    },
+    {
+      "ingredient": "rftoolsbuilder:shape_card_def",
+      "count": 1
+    },
+    {
+      "ingredient": "ftbarmory:adamantite_ingot",
+      "count": 2
+    }
+  ],
+  "results": [
+    {
+      "id": "rftoolsbuilder:shape_card_quarry"
+    }
+  ],
+  "ticks": 1200,
+  "energy_per_tick": 1000
+}

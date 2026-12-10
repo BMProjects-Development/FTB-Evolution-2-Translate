@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:ender"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "ftb:vinteum"
+    }
+  ],
+  "type": "productivebees:bee_conversion",
+  "item": "#c:dusts/vinteum",
+  "result": "ftb:vinteum",
+  "source": "productivebees:ender"
+}

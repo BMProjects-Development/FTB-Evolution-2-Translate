@@ -29,7 +29,7 @@
       "id": "apotheosis:pinnacle_spawner_upgrade_rune"
     }
   ],
-  "ticks": 2000,
+  "ticks": 200,
   "energy_per_tick": 25000,
   "stage": "skyline3_unlocked"
 }

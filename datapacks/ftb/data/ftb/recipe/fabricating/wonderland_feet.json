@@ -43,7 +43,7 @@
       "id": "ltxi:wonderland_feet"
     }
   ],
-  "ticks": 2000,
+  "ticks": 200,
   "energy_per_tick": 25000,
   "stage": "skyline3_unlocked"
 }

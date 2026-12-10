@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ftbmaterials:fluorite_block"
+  ],
+  "result": {
+    "id": "ftbmaterials:fluorite_gem",
+    "count": 9
+  }
+}

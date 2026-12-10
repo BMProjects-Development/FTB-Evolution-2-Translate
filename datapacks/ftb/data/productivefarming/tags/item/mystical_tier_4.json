@@ -22,6 +22,10 @@
       "required": false
     },
     {
+      "id": "mysticalagriculture:sunstone_seeds",
+      "required": false
+    },
+    {
       "id": "mysticalagriculture:redstone_crystal_seeds",
       "required": false
     }

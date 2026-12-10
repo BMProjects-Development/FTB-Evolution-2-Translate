@@ -382,3 +382,22 @@
 	advanced_light_wand_glowing_duration = 800
 	#Light Wand Blocks emit particles
 	light_wand_block_particles = true
+
+#Chisel 3 Compat (Server)
+[server_chisels]
+	#Celestigem Chisel FE Capacity
+	# Default: 1000
+	# Range: > 1
+	celestigem_chisel_max_energy_storage = 1000
+	#Celestigem Chisel FE/t
+	# Default: 1
+	# Range: > 1
+	celestigem_chisel_energy_every_tick = 1
+	#Eclipse Alloy Chisel FE Capacity
+	# Default: 10000
+	# Range: > 1
+	eclipse_alloy_chisel_max_energy_storage = 10000
+	#Eclipse Alloy Chisel FE/t
+	# Default: 10
+	# Range: > 1
+	eclipse_alloy_chisel_energy_every_tick = 10

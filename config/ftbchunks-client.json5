@@ -154,6 +154,11 @@
      */
     enabled: true,
     /*
+     * Show entity heads on minimap
+     * Default: true
+     */
+    entity_heads: true,
+    /*
      * When true, minimap rotation is locked to North = Up
      * Default: true
      */
@@ -212,21 +217,22 @@
       entities: true,
       // Entity icons on minimap
       entity_icon: {
-        "productivebees:green_carpenter_bee": true,
-        "minecraft:wandering_trader": true,
-        "minecraft:pig": true,
-        "productivebees:yellow_black_carpenter_bee": true,
-        "minecraft:trader_llama": true,
-        "minecraft:villager": true,
-        "evilcraft:vengeance_spirit": true,
-        "thunderrelics:thunder_king": true,
+        "minecraft:skeleton": true,
+        "minecraft:bat": true,
+        "minecraft:witch": true,
+        "minecraft:fox": true,
+        "minecraft:sheep": true,
+        "minecraft:goat": true,
         "minecraft:cow": true,
+        "minecraft:enderman": true,
+        "minecraft:spider": true,
         "minecraft:chicken": true,
-        "minecraft:wolf": true,
-        "minecraft:warden": true,
+        "minecraft:zombie": true,
+        "minecraft:drowned": true,
+        "minecraft:creeper": true,
         "iceandfire:hippocampus": true,
-        "artifacts:mimic": true,
-        "minecraft:bee": true,
+        "minecraft:zombie_villager": true,
+        "arsmagicalegacy:mana_creeper": true,
       },
       /*
        * Make entity icons on the minimap larger
@@ -271,6 +277,11 @@
         "ftbchunks:real_time",
         "ftbchunks:debug",
       ],
+      /*
+       * Show label prefixes on minimap info lines?
+       * Default: false
+       */
+      info_labels: false,
       /*
        * Info displayed under minimap
        * Default: ["ftbchunks:player_pos", "ftbchunks:biome", "ftbchunks:zone", "ftbchunks:fps", "ftbchunks:game_time", "ftbchunks:real_time", "ftbchunks:debug"]

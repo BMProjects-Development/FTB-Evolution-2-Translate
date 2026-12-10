@@ -1,0 +1,16 @@
+{
+  "type": "ftbic:macerating",
+  "inputs": [
+    {
+      "ingredient": "advanced_ae:shattered_singularity"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "count": 1,
+        "id": "advanced_ae:quantum_infused_dust"
+      }
+    }
+  ]
+}

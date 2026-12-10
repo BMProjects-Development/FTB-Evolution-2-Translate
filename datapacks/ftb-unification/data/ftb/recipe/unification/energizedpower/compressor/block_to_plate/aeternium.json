@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "ingredient": "ftbarmory:aeternium_block"
+  },
+  "result": {
+    "count": 9,
+    "id": "ftbarmory:aeternium_plate"
+  }
+}

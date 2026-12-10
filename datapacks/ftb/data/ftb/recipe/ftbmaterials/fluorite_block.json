@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "GGG",
+    "GGG"
+  ],
+  "key": {
+    "G": "ftbmaterials:fluorite_gem"
+  },
+  "result": {
+    "id": "ftbmaterials:fluorite_block"
+  }
+}

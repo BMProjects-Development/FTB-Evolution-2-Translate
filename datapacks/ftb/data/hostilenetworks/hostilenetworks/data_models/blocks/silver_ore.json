@@ -17,7 +17,9 @@
     "iceandfire:silver_ore",
     "iceandfire:deepslate_silver_ore",
     "ltxi:silver_ore",
-    "ltxi:deepslate_silver_ore"
+    "ltxi:deepslate_silver_ore",
+    "enderio_evolution:silver_ore",
+    "enderio_evolution:deepslate_silver_ore"
   ],
   "name_color": "#D6DCE4",
   "display": {

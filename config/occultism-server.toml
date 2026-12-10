@@ -430,3 +430,29 @@
 	# Default: 20
 	# Range: > 0
 	wormholeTabletCooldown = 20
+
+#Lumberjack Settings
+[lumberjack]
+	#The maximum number of blocks a lumberjack spirit fells per tree.
+	# Default: 512
+	# Range: 1 ~ 4096
+	maxFelledBlocks = 512
+	#The maximum horizontal distance (in blocks) from the tree's base a lumberjack spirit fells logs.
+	# Default: 24
+	# Range: 1 ~ 128
+	maxFellHorizontalDistance = 24
+
+#World Generation Settings
+#These settings only affect chunks generated after they are changed, already generated terrain is not modified.
+[worldgen]
+	#Generate silver ore in stone in the overworld.
+	enableSilverOre = true
+	#Generate silver ore in deepslate in the overworld.
+	enableDeepslateSilverOre = true
+	#Generate iesnium ore in the nether.
+	#Iesnium is required for progression, only disable this if it can be obtained otherwise.
+	enableIesniumOre = true
+	#Generate underground otherworld groves in the overworld.
+	enableUndergroundGrove = true
+	#Generate otherworld trees on the surface of the overworld.
+	enableOtherworldTrees = true

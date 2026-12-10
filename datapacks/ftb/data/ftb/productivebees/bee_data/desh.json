@@ -1,0 +1,10 @@
+{
+  "attack": 1.0,
+  "flowerTag": "c:storage_blocks/desh",
+  "particleColor": "#E9BA5D",
+  "primaryColor": "#E9BA5D",
+  "secondaryColor": "#9E4539",
+  "tertiaryColor": "#F2CD7A",
+  "size": 0.8,
+  "useGlowLayer": true
+}

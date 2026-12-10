@@ -1,0 +1,14 @@
+{
+  id: "54116F4F9AA62785",
+  group: "",
+  order_index: 4,
+  filename: "progression_tiers",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  quests: [
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

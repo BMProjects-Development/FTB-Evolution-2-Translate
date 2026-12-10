@@ -17,7 +17,7 @@
       "id": "sfm:xp_goop"
     }
   ],
-  "ticks": 400,
+  "ticks": 40,
   "energy_per_tick": 2500,
   "stage": "wither_killed"
 }

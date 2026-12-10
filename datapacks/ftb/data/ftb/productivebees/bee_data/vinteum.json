@@ -1,0 +1,10 @@
+{
+  "attack": 1.0,
+  "flowerTag": "c:dusts/vinteum",
+  "particleColor": "#3D7BB0",
+  "primaryColor": "#003366",
+  "secondaryColor": "#001A33",
+  "tertiaryColor": "#2A5F8F",
+  "size": 0.8,
+  "useGlowLayer": true
+}

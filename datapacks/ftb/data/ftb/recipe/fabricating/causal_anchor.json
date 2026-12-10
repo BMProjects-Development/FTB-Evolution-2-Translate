@@ -22,7 +22,15 @@
       "count": 8
     },
     {
-      "ingredient": "ltxi:nova",
+      "ingredient": {
+        "neoforge:ingredient_type": "neoforge:components",
+        "components": {
+          "ltxi:upgrades": {
+            "ltxi:default/nova": 1
+          }
+        },
+        "items": "ltxi:nova"
+      },
       "count": 1
     },
     {

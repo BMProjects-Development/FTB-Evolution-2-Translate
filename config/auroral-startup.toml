@@ -5,3 +5,9 @@
 	# Default: 64
 	# Range: 16 ~ 64
 	snowball_max_stack_size = 64
+
+[brewing]
+	#Allow brewing a Water Bottle with Frozen Petals to make an Awkward Potion
+	frozen_petals_awkward_potion = true
+	#Allow brewing an Awkward Potion with a Glow Leek to make a Potion of Night Vision
+	glow_leek_night_vision_potion = true

@@ -127,6 +127,14 @@
           "cost": 1,
           "max_claims": 1,
           "per_player_max_claims": true
+        },
+        {
+          "name": "replica_ingot",
+          "item": {
+            "id": "replication:replica_ingot",
+            "count": 1
+          },
+          "cost": 8
         }
       ]
     }

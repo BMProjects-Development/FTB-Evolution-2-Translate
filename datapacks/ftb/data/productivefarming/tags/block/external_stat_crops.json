@@ -26,6 +26,10 @@
       "required": false
     },
     {
+      "id": "mysticalagriculture:fluorite_crop",
+      "required": false
+    },
+    {
       "id": "mysticalagriculture:iesnium_crop",
       "required": false
     },
@@ -35,6 +39,14 @@
     },
     {
       "id": "mysticalagriculture:moonstone_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:sunstone_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:vinteum_crop",
       "required": false
     },
     {
@@ -59,6 +71,34 @@
     },
     {
       "id": "mysticalagriculture:xychorium_crop",
+      "required": false
+    },
+    {
+      "id": "witchery:belladonna",
+      "required": false
+    },
+    {
+      "id": "witchery:garlic",
+      "required": false
+    },
+    {
+      "id": "witchery:mandrake",
+      "required": false
+    },
+    {
+      "id": "witchery:snowbell",
+      "required": false
+    },
+    {
+      "id": "witchery:water_artichoke",
+      "required": false
+    },
+    {
+      "id": "witchery:wolfsbane",
+      "required": false
+    },
+    {
+      "id": "witchery:wormwood",
       "required": false
     }
   ]

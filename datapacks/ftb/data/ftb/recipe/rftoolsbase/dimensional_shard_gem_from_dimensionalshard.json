@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "rftoolsbase"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "rftoolsbase:dimensionalshard"
+  ],
+  "result": {
+    "id": "ftbmaterials:dimensional_shard_gem"
+  }
+}

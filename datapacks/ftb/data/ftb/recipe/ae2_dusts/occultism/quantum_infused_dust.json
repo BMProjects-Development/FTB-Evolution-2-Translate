@@ -1,0 +1,10 @@
+{
+  "type": "occultism:crushing",
+  "ignore_crushing_multiplier": true,
+  "ingredient": "advanced_ae:shattered_singularity",
+  "result": {
+    "type": "occultism:item",
+    "count": 1,
+    "id": "advanced_ae:quantum_infused_dust"
+  }
+}

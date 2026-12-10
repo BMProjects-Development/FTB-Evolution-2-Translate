@@ -1,7 +1,6 @@
 {
   "replace": false,
-  "values": [],
-  "remove": [
+  "values": [
     "#ftbarmory:protected_ores"
   ]
 }

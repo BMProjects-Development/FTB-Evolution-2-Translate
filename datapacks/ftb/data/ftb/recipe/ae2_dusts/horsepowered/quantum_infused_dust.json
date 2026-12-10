@@ -1,0 +1,8 @@
+{
+  "type": "horsepowered:grinding",
+  "ingredient": "advanced_ae:shattered_singularity",
+  "result": {
+    "id": "advanced_ae:quantum_infused_dust"
+  },
+  "time": 16
+}

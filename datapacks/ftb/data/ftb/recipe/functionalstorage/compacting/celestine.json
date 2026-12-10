@@ -1,0 +1,10 @@
+{
+	"type": "functionalstorage:custom_compacting",
+	"higher_input": {
+		"id": "nodeworks:celestine_block"
+	},
+	"lower_input": {
+		"count": 4,
+		"id": "nodeworks:celestine_shard"
+	}
+}

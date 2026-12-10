@@ -2,3 +2,29 @@
 CleanView = true
 #Adds the red vignette aroud your screen if you are near to the boarder.
 BoarderVignette = true
+#Enables custom vIgnette color
+CustomVignetteColorEnable = false
+#custom vignette red
+# Default: 0.0
+# Range: 0.0 ~ 1.0
+CustomVignetteRed = 0.0
+#custom vignette green
+# Default: 0.0
+# Range: 0.0 ~ 1.0
+CustomVignetteGreen = 0.0
+#custom vignette blue
+# Default: 0.0
+# Range: 0.0 ~ 1.0
+CustomVignetteBlue = 0.0
+#Sets the screenefeckt when using a spy glas
+#Allowed Values: none, vignette, on
+SpyglassEffekt = "none"
+#The screen screenefeckt when warin items (Carved pumpkin).
+#Allowed Values: none, vignette, on
+EquipmentEffekt = "none"
+#The freezing effekt on the screen
+#Allowed Values: none, vignette, on
+FreezingEffekt = "on"
+#The effekt when entering a Portal
+#Allowed Values: none, vignette, on
+PortalEffekt = "on"

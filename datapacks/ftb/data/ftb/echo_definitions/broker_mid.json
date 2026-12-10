@@ -134,6 +134,26 @@
             "count": 8
           },
           "cost": 20
+        },
+        {
+          "name": "budding_coal",
+          "item": {
+            "id": "geore:budding_coal",
+            "count": 1
+          },
+          "cost": 50,
+          "max_claims": 4,
+          "per_player_max_claims": true
+        },
+        {
+          "name": "budding_aluminum",
+          "item": {
+            "id": "geore:budding_aluminum",
+            "count": 1
+          },
+          "cost": 50,
+          "max_claims": 4,
+          "per_player_max_claims": true
         }
       ]
     }

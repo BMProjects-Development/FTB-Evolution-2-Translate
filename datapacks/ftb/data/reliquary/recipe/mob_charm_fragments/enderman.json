@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "reliquary:nebulous_heart",
+    "S": "#c:ender_pearls"
+  },
+  "pattern": [
+    "PPP",
+    "SPS",
+    "PPP"
+  ],
+  "result": {
+    "components": {
+      "reliquary:entity_name": "minecraft:enderman"
+    },
+    "id": "reliquary:mob_charm_fragment"
+  }
+}

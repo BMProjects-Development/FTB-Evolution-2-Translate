@@ -16,6 +16,6 @@
     }
   ],
   "ticks": 40,
-  "energy_per_tick": 25000,
+  "energy_per_tick": 250,
   "stage": "skyline_unlocked"
 }

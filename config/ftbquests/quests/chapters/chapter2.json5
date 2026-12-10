@@ -1,0 +1,14 @@
+{
+  id: "466D5CEF2F551C06",
+  group: "",
+  order_index: 3,
+  filename: "chapter2",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  quests: [
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

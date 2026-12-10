@@ -23,7 +23,7 @@
       "id": "oritechthings:addon_block_capacitor_tier_5"
     }
   ],
-  "ticks": 500,
+  "ticks": 250,
   "energy_per_tick": 4000,
   "stage": "oritech_atomic_forge"
 }

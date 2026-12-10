@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "reliquary:withered_rib",
+    "S": "minecraft:bone",
+    "T": "minecraft:wither_skeleton_skull"
+  },
+  "pattern": [
+    "PPP",
+    "STS",
+    "PPP"
+  ],
+  "result": {
+    "components": {
+      "reliquary:entity_name": "minecraft:wither_skeleton"
+    },
+    "id": "reliquary:mob_charm_fragment"
+  }
+}

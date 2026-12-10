@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "ftb:coffee"
+    "ftb:coffee",
+    "bhc:relic_apple"
   ]
 }

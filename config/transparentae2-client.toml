@@ -1,6 +1,7 @@
 #Render item stacks moving along observed AE2 transfer paths.
 renderTransferItems = true
-#Movement speed of rendered transfer items in blocks per second.
+#Near-camera movement speed in blocks per second. Speed smoothly increases up to 100 farther away.
+#Transfers exceeding three seconds are sped up further to finish within that limit.
 # Default: 6.0
 # Range: 0.1 ~ 100.0
 itemMovementSpeed = 6.0

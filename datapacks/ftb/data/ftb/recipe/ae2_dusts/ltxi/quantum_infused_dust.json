@@ -1,0 +1,14 @@
+{
+  "type": "ltxi:grinding",
+  "item_inputs": [
+    {
+      "ingredient": "advanced_ae:shattered_singularity"
+    }
+  ],
+  "item_results": [
+    {
+      "count": 1,
+      "id": "advanced_ae:quantum_infused_dust"
+    }
+  ]
+}

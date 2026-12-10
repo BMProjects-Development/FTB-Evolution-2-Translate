@@ -31,7 +31,7 @@
       "id": "oritech:exo_jetpack"
     }
   ],
-  "ticks": 2400,
-  "energy_per_tick": 50000,
+  "ticks": 240,
+  "energy_per_tick": 60000,
   "stage": "skyline3_unlocked"
 }

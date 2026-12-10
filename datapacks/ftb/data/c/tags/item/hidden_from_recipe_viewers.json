@@ -58,19 +58,15 @@
     "ftbarmory:adamantite_dust",
     "ftbarmory:adamantite_small_dust",
     "ftbarmory:adamantite_tiny_dust",
-    "ftbarmory:adamantite_gear",
     "ftbarmory:adamantite_wire",
     "ftbarmory:aeternium_raw_ore",
     "ftbarmory:aeternium_dust",
     "ftbarmory:aeternium_small_dust",
     "ftbarmory:aeternium_tiny_dust",
-    "ftbarmory:aeternium_gear",
-    "ftbarmory:aeternium_wire",
     "ftbarmory:aurichalcum_raw_ore",
     "ftbarmory:aurichalcum_dust",
     "ftbarmory:aurichalcum_small_dust",
     "ftbarmory:aurichalcum_tiny_dust",
-    "ftbarmory:aurichalcum_gear",
     "ftbarmory:aurichalcum_wire",
     "chisel:coal_coke_array",
     "chisel:coal_coke_braid",
@@ -113,6 +109,7 @@
       "id": "enderio_evolution:capacitor_vibranium",
       "required": false
     },
+    "enderio_evolution:eternal_creative_power",
     {
       "id": "geore:allthemodium_block",
       "required": false

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "rftoolsbase:infused_diamond",
+    "i": "#c:ingots/iron",
+    "s": "ftbmaterials:dimensional_shard_gem"
+  },
+  "pattern": [
+    "sis",
+    "iXi",
+    "sis"
+  ],
+  "result": {
+    "id": "rftoolsutility:module_template"
+  }
+}

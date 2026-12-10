@@ -1,18 +1,7 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:not",
-      "value": {
-        "type": "neoforge:tag_empty",
-        "tag": "c:dusts/fluorite"
-      }
-    },
-    {
-      "type": "neoforge:not",
-      "value": {
-        "type": "neoforge:tag_empty",
-        "tag": "c:gems/fluorite"
-      }
+      "type": "neoforge:never"
     }
   ],
   "type": "occultism:crystallize",

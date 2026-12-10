@@ -1,0 +1,10 @@
+{
+  "items": {
+    "enderio_evolution:deepslate_silver_ore": "ftbmaterials:silver_deepslate_ore",
+    "enderio_evolution:silver_ore": "ftbmaterials:silver_stone_ore"
+  },
+  "ore_blocks": {
+    "enderio_evolution:deepslate_silver_ore": "ftbmaterials:silver_deepslate_ore",
+    "enderio_evolution:silver_ore": "ftbmaterials:silver_stone_ore"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "ingredient": "ftbarmory:aurichalcum_block"
+  },
+  "result": {
+    "count": 9,
+    "id": "ftbarmory:aurichalcum_plate"
+  }
+}

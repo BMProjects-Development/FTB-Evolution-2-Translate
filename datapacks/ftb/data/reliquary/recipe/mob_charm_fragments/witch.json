@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "reliquary:witch_hat",
+    "S": "minecraft:glass_bottle",
+    "T": "minecraft:spider_eye"
+  },
+  "pattern": [
+    "PPP",
+    "STS",
+    "PPP"
+  ],
+  "result": {
+    "components": {
+      "reliquary:entity_name": "minecraft:witch"
+    },
+    "id": "reliquary:mob_charm_fragment"
+  }
+}

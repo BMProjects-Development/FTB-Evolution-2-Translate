@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "agritechevolved:tree",
+  "sapling": "twilightforest:mangrove_sapling",
+  "soils": [
+    "#agritechevolved:tree_soils"
+  ],
+  "drops": [
+    {
+      "item": "twilightforest:mangrove_log",
+      "min": 2,
+      "max": 6,
+      "chance": 1.0
+    },
+    {
+      "item": "twilightforest:mangrove_sapling",
+      "min": 1,
+      "max": 2,
+      "chance": 0.5
+    },
+    {
+      "item": "minecraft:stick",
+      "min": 1,
+      "max": 2,
+      "chance": 0.5
+    }
+  ]
+}

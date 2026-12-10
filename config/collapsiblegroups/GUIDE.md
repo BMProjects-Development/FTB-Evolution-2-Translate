@@ -83,7 +83,6 @@ Namespaces this pack's groups actually use.
 | `apothic_enchanting` | `Apothic Enchanting` |
 | `arsmagicalegacy` | `Ars Magica Legacy` |
 | `betterblockz` | `Better Blockz` |
-| `betterfishtanks` | `Better Fishtanks` |
 | `cabletiers` | `Cabletiers` |
 | `chisel` | `Chisel` |
 | `comforts` | `Comforts` |

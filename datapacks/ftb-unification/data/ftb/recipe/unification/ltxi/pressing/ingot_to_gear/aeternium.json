@@ -1,0 +1,16 @@
+{
+  "type": "ltxi:pressing",
+  "item_inputs": [
+    {
+      "count": 4,
+      "ingredient": "#c:ingots/aeternium"
+    }
+  ],
+  "item_results": [
+    {
+      "count": 1,
+      "id": "ftbarmory:aeternium_gear"
+    }
+  ],
+  "mode": "ltxi:gear_pressing"
+}

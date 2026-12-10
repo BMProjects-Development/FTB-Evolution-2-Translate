@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "reliquary:zombie_heart",
+    "S": "minecraft:rotten_flesh",
+    "T": "minecraft:golden_sword"
+  },
+  "pattern": [
+    "PPP",
+    "STS",
+    "PPP"
+  ],
+  "result": {
+    "components": {
+      "reliquary:entity_name": "minecraft:zombified_piglin"
+    },
+    "id": "reliquary:mob_charm_fragment"
+  }
+}

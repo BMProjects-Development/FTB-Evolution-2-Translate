@@ -9,6 +9,6 @@
   "results": [
     { "id": "magnumtorch:amethyst_magnum_torch" }
   ],
-  "ticks": 400,
+  "ticks": 40,
   "energy_per_tick": 2500
 }

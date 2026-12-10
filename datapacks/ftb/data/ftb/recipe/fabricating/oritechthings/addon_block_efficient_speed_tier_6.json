@@ -23,7 +23,7 @@
       "id": "oritechthings:addon_block_efficient_speed_tier_6"
     }
   ],
-  "ticks": 800,
+  "ticks": 400,
   "energy_per_tick": 20000,
   "stage": "skyline3_unlocked"
 }

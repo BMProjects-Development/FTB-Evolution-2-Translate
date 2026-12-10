@@ -9,14 +9,6 @@ const resolveTradeText = (value) => {
   return text.startsWith("translate:") ? Text.translate(text.substring("translate:".length)) : value;
 };
 
-const serializeTradeText = (value) => {
-  let key = null;
-  try {
-    key = value.getContents().getKey();
-  } catch (ignored) {}
-  return key ? "translate:" + key : String(value);
-};
-
 allTrades.forEach((trade) => {
   before_cobble.trades.push(trade);
   after_cobble.trades.push(trade);
@@ -36,6 +28,16 @@ const allayTradeTables = {
   wither_killed: after_wither,
   dragon_killed: after_dragon,
 };
+
+const allayTradeRegistry = {};
+
+Object.keys(allayTradeTables).forEach((key) => {
+  allayTradeTables[key].trades.forEach((option, index) => {
+    if (!option.entry || option.entry.allayTradeId) return;
+    option.entry.allayTradeId = key + ":" + index;
+    allayTradeRegistry[option.entry.allayTradeId] = option.entry;
+  });
+});
 
 const highestTradeTable = (stages) => {
   let best = "before_cobble";
@@ -78,35 +80,19 @@ const buildAllayTrade = (source) => {
   return trade;
 };
 
-const storeAllayTrade = (allay, trade) => {
-  let stored = {
-    buy: String(trade.buy),
+const storeAllayTrade = (allay, tradeId) => {
+  allay.persistentData.trade = {
+    tradeId: tradeId,
     isTrading: false,
     fairy: false,
     spawnTime: Utils.getSystemTime(),
   };
-  if (trade.sell) stored.sell = String(trade.sell);
-  if (trade.action) stored.action = String(trade.action);
-  if (trade.success_message) stored.success_message = serializeTradeText(trade.success_message);
-  if (trade.spawn_message) stored.spawn_message = serializeTradeText(trade.spawn_message);
-  if (trade.name) stored.name = serializeTradeText(trade.name);
-  allay.persistentData.trade = stored;
 };
 
-const readAllayTrade = (allay) => {
-  let data = allay.persistentData.getCompoundOrEmpty("trade");
-  let read = (key) => {
-    let value = data.getStringOr(key, "");
-    return value ? value : null;
-  };
-  return {
-    buy: read("buy"),
-    sell: read("sell"),
-    action: read("action"),
-    success_message: read("success_message"),
-    spawn_message: read("spawn_message"),
-    name: read("name"),
-  };
+const readAllayTrade = (data) => {
+  let id = String(data.getStringOr("tradeId", ""));
+  if (!id || !Object.prototype.hasOwnProperty.call(allayTradeRegistry, id)) return null;
+  return buildAllayTrade(allayTradeRegistry[id]);
 };
 
 const returnAllayHeldItem = (level, allay) => {
@@ -145,7 +131,7 @@ const event_allay = {
 
     let trade = buildAllayTrade(picked);
     let allay = level.createEntity("minecraft:allay");
-    storeAllayTrade(allay, trade);
+    storeAllayTrade(allay, picked.allayTradeId);
     allay.setGlowing(true);
     allay.setPos(location.pos.x, location.pos.y + 1, location.pos.z);
     allay.setInvulnerable(true);
@@ -169,14 +155,15 @@ ItemEvents.entityInteracted((event) => {
   if (!target || target.type !== "minecraft:allay") return;
 
   let data = target.persistentData.getCompoundOrEmpty("trade");
-  if (!data.contains("buy")) return;
+  if (!data.contains("tradeId")) return;
   if (data.getBooleanOr("fairy", false)) return;
   if (data.getBooleanOr("isTrading", false)) {
     event.cancel();
     return;
   }
 
-  let trade = readAllayTrade(target);
+  let trade = readAllayTrade(data);
+  if (!trade) return;
   if (item.id !== trade.buy) {
     player.sendSystemMessage(Text.translate("ftb.event_system.text.dont_want").red().bold());
     server.scheduleInTicks(2, () => {

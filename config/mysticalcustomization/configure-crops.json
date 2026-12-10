@@ -64,5 +64,8 @@
   },
   "mysticalagriculture:vibrant_alloy": {
     "enabled": false
+  },
+  "mysticalagriculture:fluorite": {
+    "enabled": true
   }
 }

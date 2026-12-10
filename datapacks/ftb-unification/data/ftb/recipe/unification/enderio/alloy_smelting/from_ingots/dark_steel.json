@@ -8,8 +8,8 @@
       "ingredient": "#c:ingots/iron"
     },
     {
-      "count": 2,
-      "ingredient": "#c:dusts/redstone"
+      "count": 1,
+      "ingredient": "minecraft:obsidian"
     },
     {
       "count": 1,

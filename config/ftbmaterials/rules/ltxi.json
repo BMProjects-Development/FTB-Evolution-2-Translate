@@ -207,13 +207,6 @@
       }
     },
     {
-      "path": "item_inputs/ingredient",
-      "action": {
-        "field": "ingredient",
-        "output_value": "<item_tag_map>"
-      }
-    },
-    {
       "path": "item_results/id",
       "action": {
         "field": "id",

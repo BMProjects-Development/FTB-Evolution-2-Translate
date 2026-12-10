@@ -156,7 +156,7 @@
 	# Default: 100000
 	# Range: > 1
 	energy_capacity = 100000
-	#Energy generated per tick
+	#Base energy generated per tick
 	# Default: 80
 	# Range: > 1
 	energy_generation = 64
@@ -171,7 +171,7 @@
 	# Default: 100000
 	# Range: > 1
 	energy_capacity = 80000
-	#Energy generated per tick
+	#Base energy generated per tick
 	# Default: 30
 	# Range: > 1
 	energy_generation = 32
@@ -275,3 +275,14 @@
 	# Default: 80
 	# Range: > 1
 	energy_usage = 80
+
+#Gas Turbine
+[gas_turbine]
+	#Base energy capacity
+	# Default: 20000000
+	# Range: > 1
+	energy_capacity = 20000000
+	#Base energy generated per tick
+	# Default: 8192
+	# Range: > 1
+	energy_generation = 8192

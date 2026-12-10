@@ -242,7 +242,7 @@
 		"size": 1.5,
 		"cost": 1,
 		"rewards": [
-			{ "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:melee_damage", "value": 0.05, "operation": "addition" } }
+			{ "type": "puffish_skills:attribute", "data": { "attribute": "animusnv:unarmed_damage", "value": 3.0, "operation": "addition" } }
 		]
 	},
 

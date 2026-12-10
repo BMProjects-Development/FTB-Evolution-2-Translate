@@ -901,19 +901,11 @@ beamOverclock = true
 # Default: 0.0
 # Range: 0.0 ~ 1000000.0
 beamOverclockMaxSpeed = 0.0
-#The FE per tick a Combustion Dynamo makes while it burns oil and water, before any additive
-# Default: 320
-# Range: 0 ~ 10000000
-combustionDynamoOutput = 320
-#How many ticks a Combustion Dynamo runs on each mB of oil, before any additive
-# Default: 10
-# Range: 1 ~ 100000
-combustionDynamoTicksPerOil = 10
 #The mB of water a Combustion Dynamo uses each tick it runs, before any additive
 # Default: 1
 # Range: 0 ~ 100000
 combustionDynamoWaterPerTick = 1
-#The mB each of a Combustion Dynamo's oil and water tanks holds
+#The mB each of a Combustion Dynamo's fuel and water tanks holds
 # Default: 8000
 # Range: 1000 ~ 1000000
 combustionDynamoTankCapacity = 8000
@@ -1251,3 +1243,79 @@ abyssalEnchanterBlacklist = []
 # Default: 3200
 # Range: 64 ~ 12800
 eyeOfTheSeaBiomeSearchRadius = 3200
+#Percent chance per declining stat to keep the parent's value on a successful serum-boosted mutation or refinement. 0 disables protection; 100 prevents all stat losses. Improvements are unchanged
+# Default: 50.0
+# Range: 0.0 ~ 100.0
+mutatorBoostedStatProtectionChance = 50.0
+#The beam power a Bacterial Enrichment Catalyst needs from its source crystal before it works
+# Default: 500
+# Range: > 0
+enrichmentMinPower = 500
+#The lowest purity a cultivated crystal must have before a Bacterial Enrichment Catalyst will work on it. Regression never drops a crystal below this
+# Default: 4.0
+# Range: 3.0 ~ 12.0
+enrichmentMinCrystalPurity = 4.0
+#The highest purity a Bacterial Enrichment Catalyst can raise a crystal to
+# Default: 12.0
+# Range: 6.0 ~ 12.0
+enrichmentMaxPurity = 12.0
+#The AP one enrichment cycle costs for a crystal at purity 6
+# Default: 1000000
+# Range: > 1
+enrichmentBaseAp = 1000000
+#How much the AP cost of an enrichment cycle multiplies for each whole point of crystal purity
+# Default: 2.0
+# Range: 1.0 ~ 16.0
+enrichmentApGrowth = 2.0
+#The purity a successful enrichment cycle adds
+# Default: 0.1
+# Range: 0.01 ~ 1.0
+enrichmentStep = 0.1
+#The purity a failed enrichment cycle removes
+# Default: 0.2
+# Range: 0.0 ~ 3.0
+enrichmentRegression = 0.2
+#How far above the source beam's purity a Bacterial Enrichment Catalyst can push a crystal
+# Default: 1.5
+# Range: 0.1 ~ 9.0
+enrichmentMaxOverreach = 1.5
+#How far below the source beam's purity a crystal must be for the regression chance to reach its minimum
+# Default: 1.0
+# Range: 0.01 ~ 9.0
+enrichmentSafeMargin = 1.0
+#The regression chance of an enrichment cycle when the source beam is purer than the crystal by the safe margin or more
+# Default: 0.02
+# Range: 0.0 ~ 1.0
+enrichmentMinChance = 0.02
+#The regression chance of an enrichment cycle when the crystal and the source beam have the same purity
+# Default: 0.1
+# Range: 0.0 ~ 1.0
+enrichmentParityChance = 0.1
+#The regression chance of an enrichment cycle when the crystal is at the overreach limit above the source beam
+# Default: 0.3
+# Range: 0.0 ~ 1.0
+enrichmentMaxChance = 0.3
+#The colony one enrichment cycle uses for a crystal at purity 6
+# Default: 100
+# Range: > 0
+enrichmentColonyBase = 100
+#How much the colony cost of an enrichment cycle multiplies for each whole point of crystal purity
+# Default: 1.4142
+# Range: 1.0 ~ 16.0
+enrichmentColonyGrowth = 1.4142
+#The extra share of colony an enrichment cycle uses for each point the crystal is above the source beam's purity
+# Default: 1.0
+# Range: 0.0 ~ 100.0
+enrichmentOverreachColony = 1.0
+#The share of colony cost saved when the colony is at the mutation resistance cap
+# Default: 0.5
+# Range: 0.0 ~ 1.0
+enrichmentResistanceSaving = 0.5
+#How strongly injector beam purity above 3.0 raises the FE a Fusion Plant makes for each AP. The bonus grows with the logarithm of the purity
+# Default: 0.5
+# Range: 0.0 ~ 10.0
+fusionPurityBonus = 0.5
+#The share added to a Fusion Plant's output ceiling and maximum output for each point of its heart crystal's purity above 3.0
+# Default: 0.1
+# Range: 0.0 ~ 10.0
+fusionHeartCeilingBonus = 0.1

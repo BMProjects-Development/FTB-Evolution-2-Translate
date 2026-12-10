@@ -296,14 +296,6 @@
           "cost": 120
         },
         {
-          "name": "fish_tank_block",
-          "item": {
-            "id": "betterfishtanks:fish_tank_block",
-            "count": 1
-          },
-          "cost": 40
-        },
-        {
           "name": "petri_methanogens",
           "item": {
             "id": "nautec:petri_dish",

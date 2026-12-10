@@ -4,10 +4,10 @@ const hideFromJEI = [
   "justdirethings:time_crystal_cluster_large",
   "neovitae:dungeon_tester",
   "mysticalagriculture:copper_alloy_seeds",
-  "mysticalagriculture:copper_alloy_essence",
   "arsmagicalegacy:nature_scythe",
   "arsmagicalegacy:winters_grasp",
   "enderio:block_detector",
+  "ftbmaterials:netherite_wire",
 ]
 
 const georeBuds = {

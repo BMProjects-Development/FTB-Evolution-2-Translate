@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "reliquary:molten_core",
+    "S": "#c:rods/blaze",
+    "T": "minecraft:blaze_powder"
+  },
+  "pattern": [
+    "PPP",
+    "STS",
+    "PPP"
+  ],
+  "result": {
+    "components": {
+      "reliquary:entity_name": "minecraft:blaze"
+    },
+    "id": "reliquary:mob_charm_fragment"
+  }
+}

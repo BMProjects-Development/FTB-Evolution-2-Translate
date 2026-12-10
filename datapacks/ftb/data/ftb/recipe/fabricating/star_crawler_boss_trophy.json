@@ -41,6 +41,6 @@
       "id": "stellaris:star_crawler_boss_trophy"
     }
   ],
-  "ticks": 36000,
-  "energy_per_tick": 1000000
+  "ticks": 3600,
+  "energy_per_tick": 100000
 }

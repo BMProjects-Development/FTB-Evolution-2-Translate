@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "reliquary:chelicerae",
+    "S": "#c:strings",
+    "T": "minecraft:spider_eye"
+  },
+  "pattern": [
+    "PPP",
+    "STS",
+    "PPP"
+  ],
+  "result": {
+    "components": {
+      "reliquary:entity_name": "minecraft:spider"
+    },
+    "id": "reliquary:mob_charm_fragment"
+  }
+}

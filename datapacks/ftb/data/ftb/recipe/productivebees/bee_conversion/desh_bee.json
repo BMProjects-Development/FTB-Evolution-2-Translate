@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:ender"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "ftb:desh"
+    }
+  ],
+  "type": "productivebees:bee_conversion",
+  "item": "#c:storage_blocks/desh",
+  "result": "ftb:desh",
+  "source": "productivebees:ender"
+}

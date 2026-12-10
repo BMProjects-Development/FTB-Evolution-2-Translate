@@ -11,7 +11,7 @@
   "results": [
     { "id": "jamd:end_portal" }
   ],
-  "ticks": 800,
+  "ticks": 80,
   "energy_per_tick": 10000,
   "stage": "skyline3_unlocked"
 }

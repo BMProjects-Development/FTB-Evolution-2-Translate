@@ -1,0 +1,13 @@
+{
+  "type": "oritech:pulverizer",
+  "itemInputs": [
+    "advanced_ae:shattered_singularity"
+  ],
+  "itemResults": [
+    {
+      "count": 1,
+      "id": "advanced_ae:quantum_infused_dust"
+    }
+  ],
+  "time": 100
+}

@@ -8,6 +8,15 @@
         "nutritional:protein": 0.2,
         "nutritional:vegetable": 0.2
       }
+    },
+    "bhc:relic_apple": {
+      "scales": {
+        "nutritional:dairy": 1.5,
+        "nutritional:fruit": 1.5,
+        "nutritional:grain": 1.5,
+        "nutritional:protein": 1.5,
+        "nutritional:vegetable": 1.5
+      }
     }
   }
 }

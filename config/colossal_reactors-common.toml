@@ -230,9 +230,9 @@
 		# Default: 4.0
 		# Range: 0.0 ~ 1.7976931348623157E308
 		000_defaultRfPerSteamMb = 4.0
-		#Default coil-layer setting in turbine builder (GUI shows this + 1). Default: 1 (= 2 layers in GUI)
+		#Default coil-layer count in turbine builder (applied as-is). Default: 1
 		# Default: 1
-		# Range: 0 ~ 32
+		# Range: 1 ~ 32
 		001_defaultCoilLayerCount = 1
 
 	#Turbine balance (global multipliers and steam cap)
@@ -279,6 +279,28 @@
 		# Default: 0.3
 		# Range: 0.0 ~ 10.0
 		000_emptyCoilEfficiency = 0.3
+		#Recreate old bug: skip air cells when averaging coil-zone efficiency (solid coils only). Default: false (air counted)
+		001_legacyIgnoreAirInCoilAverage = false
+		#Max steam-flow bonus from useful coil depth (asymptote). L=1 gives 0. Default: 0.20
+		# Default: 0.2
+		# Range: 0.0 ~ 1.0
+		002_flowLayerBonusMax = 0.2
+		#Target useful coil layers ≈ round(exteriorAlong / this); exteriorAlong = interior + 2 casing. Default: 10 (16→2, 32→3, 64→6)
+		# Default: 10
+		# Range: 1 ~ 64
+		003_flowLayerHeightDiv = 10
+		#Hard cap on useful coil-layer target for flow depth bonus. Default: 8
+		# Default: 8
+		# Range: 1 ~ 32
+		004_flowLayerTargetMax = 8
+		#Interior cross-section area (blocks) for full height-based target (7x7=49). Smaller footprints scale target down. Default: 49
+		# Default: 49
+		# Range: 1 ~ 4096
+		005_flowLayerFootprintRef = 49
+		#Valid blade count for full flow-depth bonus gate. Below this, bonus scales linearly. Default: 64
+		# Default: 64
+		# Range: > 1
+		006_flowLayerBladeGate = 64
 
 	#Structure validation
 	[turbine.validation]
@@ -350,3 +372,13 @@
 		104_thermal_stress_alpha = 0.45
 		#Apply the same thermal stress factor to fluid coolant overheating (water/steam path). Default: true
 		105_thermal_stress_scale_fluid_cooling = true
+
+#ModDecoded website design seed material maps (CSV rows: datapack_selector;website_id).
+#Edited as a spreadsheet in Another Config Manager. Unknown website ids fall back to the first non-air material.
+[website]
+	#Turbine elec-coil map: datapack selector → ModDecoded coil token.
+	#Example: #c:storage_blocks/copper_all;copper
+	000_coil_selector_map = ["minecraft:air;air", "#c:storage_blocks/graphite;graphite", "#c:storage_blocks/iron;iron", "#c:storage_blocks/tin;tin", "#c:storage_blocks/nickel;nickel", "#c:storage_blocks/aluminum;aluminum", "#c:storage_blocks/copper_all;copper", "#c:storage_blocks/bronze;bronze", "#c:storage_blocks/constantan;constantan", "#c:storage_blocks/silver;silver", "#c:storage_blocks/gold;gold", "#c:storage_blocks/electrum;electrum", "#c:storage_blocks/netherite;netherite"]
+	#Reactor heat-sink map: datapack selector/hint → ModDecoded sink token.
+	#Example: ender_molten;ender_goo
+	001_heatsink_selector_map = ["minecraft:air;air", "water;water", "gold;gold", "ruby;ruby", "sapphire;sapphire", "diamond;diamond", "emerald;emerald", "peridot;peridot", "netherite;netherite", "graphite;graphite", "ice;ice", "ender_molten;ender_goo", "industrial_coolant;industrial_coolant", "breezium;gelid_breezium", "adamantite;adamantite", "aeternium;aeternium", "aurichalcum;aurichalcum"]

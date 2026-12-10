@@ -61,8 +61,6 @@
 	nestSpawnCooldown = 24000
 	#Centrifuges will pick up items thrown on it
 	centrifugeHopperMode = true
-	#Enable this if you have a right click harvest handler but none of the following mods: right_click_get_crops, croptopia, quark, harvest, simplefarming, reap
-	forceEnableFarmerBeeRightClickHarvest = false
 	#Enable april fools jokes
 	enableJokes = true
 	#Chance for MI quantum armor to not be effective against BeeBee.

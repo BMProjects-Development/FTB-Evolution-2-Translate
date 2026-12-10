@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    }
+  ],
   "id": "hephaestus_tools:dragonsteel_ice",
   "ingredient": {
     "item": "iceandfire:dragonsteel_ice_ingot"
@@ -10,7 +16,12 @@
     "attack_damage": 6.0,
     "attack_speed": 1.0,
     "tier": 5,
-    "enchantability": 10
+    "enchantability": 10,
+    "traits": [
+      {
+        "id": "ftbevolutioncompanion:dragonfrost"
+      }
+    ]
   },
   "handle_stats": {
     "durability_mult": 0.15,

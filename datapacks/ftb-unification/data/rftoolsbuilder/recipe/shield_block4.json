@@ -1,0 +1,20 @@
+{
+  "type": "mcjtylib:copy_components",
+  "recipe": {
+    "category": "misc",
+    "key": {
+      "M": "rftoolsbuilder:shield_block3",
+      "O": "minecraft:obsidian",
+      "n": "minecraft:nether_star",
+      "s": "ftbmaterials:dimensional_shard_gem"
+    },
+    "pattern": [
+      "nOs",
+      "OMO",
+      "sOn"
+    ],
+    "result": {
+      "id": "rftoolsbuilder:shield_block4"
+    }
+  }
+}

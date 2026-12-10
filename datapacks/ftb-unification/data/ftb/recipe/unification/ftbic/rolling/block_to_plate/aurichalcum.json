@@ -1,0 +1,16 @@
+{
+  "type": "ftbic:rolling",
+  "inputs": [
+    {
+      "ingredient": "ftbarmory:aurichalcum_block"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "ftbarmory:aurichalcum_plate",
+        "count": 9
+      }
+    }
+  ]
+}

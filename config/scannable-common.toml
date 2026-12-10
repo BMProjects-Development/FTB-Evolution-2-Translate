@@ -8,47 +8,47 @@
 	#Amount of energy used by the range module per scan.
 	# Default: 100
 	# Range: > 0
-	energyCostModuleRange = 100
+	energyCostModuleRange = 150
 	#Amount of energy used by the animal module per scan.
 	# Default: 25
 	# Range: > 0
-	energyCostModuleAnimal = 25
+	energyCostModuleAnimal = 38
 	#Amount of energy used by the monster module per scan.
 	# Default: 50
 	# Range: > 0
-	energyCostModuleMonster = 50
+	energyCostModuleMonster = 75
 	#Amount of energy used by the common ore module per scan.
 	# Default: 75
 	# Range: > 0
-	energyCostModuleOreCommon = 75
+	energyCostModuleOreCommon = 113
 	#Amount of energy used by the rare ore module per scan.
 	# Default: 100
 	# Range: > 0
-	energyCostModuleOreRare = 100
+	energyCostModuleOreRare = 150
 	#Amount of energy used by the block module per scan.
 	# Default: 100
 	# Range: > 0
-	energyCostModuleBlock = 100
+	energyCostModuleBlock = 150
 	#Amount of energy used by the fluid module per scan.
 	# Default: 50
 	# Range: > 0
-	energyCostModuleFluid = 50
+	energyCostModuleFluid = 75
 	#Amount of energy used by the entity module per scan.
 	# Default: 75
 	# Range: > 0
-	energyCostModuleEntity = 75
+	energyCostModuleEntity = 113
 	#Amount of energy used by the chest module per scan.
 	# Default: 100
 	# Range: > 0
-	energyCostModuleChest = 100
+	energyCostModuleChest = 150
 	#Amount of energy used by the spawner module per scan.
 	# Default: 100
 	# Range: > 0
-	energyCostModuleSpawner = 100
+	energyCostModuleSpawner = 150
 	#Amount of energy used by the Lootr module per scan.
 	# Default: 100
 	# Range: > 0
-	energyCostModuleLootr = 100
+	energyCostModuleLootr = 150
 
 [range]
 	#Relative amount of base scan radius added by each installed range module.
@@ -93,7 +93,7 @@
 	#How long the results from a scan should remain visible, in milliseconds.
 	# Default: 10000
 	# Range: 1000 ~ 300000
-	scanStayDuration = 10000
+	scanStayDuration = 20000
 
 [blocks]
 	#Registry names of blocks that should be ignored.

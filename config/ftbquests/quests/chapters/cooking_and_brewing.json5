@@ -2560,8 +2560,12 @@
     },
     {
       icon: {
-        id: "betterfishtanks:fish_tank_block",
+        id: "ftbquests:missing_item",
         count: 1,
+        components: {
+          "ftbquests:missing_item": "betterfishtanks:fish_tank_block",
+          "ftbquests:missing_item_count": 1,
+        },
       },
       x: -12.0,
       y: 6.0,

@@ -23,7 +23,7 @@
       "id": "oritechthings:addon_block_acceptor_tier_6"
     }
   ],
-  "ticks": 600,
+  "ticks": 300,
   "energy_per_tick": 8000,
   "stage": "skyline2_unlocked"
 }

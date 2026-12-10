@@ -454,7 +454,8 @@
       "gravel",
       "dust"
     ],
-    "smelt_xp": 0.0,
+    "smelt_to": "powah:uraninite",
+    "smelt_xp": 0.7,
     "ore_tag": "c:ores/uraninite",
     "raw_tag": "c:raw_materials/uraninite",
     "dust_yield_from_ore": 3,

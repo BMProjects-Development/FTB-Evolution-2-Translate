@@ -149,7 +149,6 @@ key_key.occultism.familiar.mummy_familiar:key.keyboard.unknown
 key_key.occultism.familiar.otherworld_bird:key.keyboard.unknown
 key_key.occultism.familiar.shub_niggurath_familiar:key.keyboard.unknown
 key_key.occultism.storage_remote:key.keyboard.unknown
-key_key.open_deepnull.desc:key.keyboard.unknown
 key_key.open_muffler_gui:key.keyboard.unknown
 key_key.oracle_index.open:key.keyboard.home
 key_key.oracle_index.search:key.keyboard.unknown
@@ -339,7 +338,7 @@ key_key.sfm.text_editor.accept_intellisense:key.keyboard.backslash
 key_key.sfm.title_screen.text_editor:key.keyboard.e:CONTROL
 key_key.sfm.toggle_label_view_key:key.keyboard.left.alt
 key_key.sfm.toggle_network_tool_overlay:key.keyboard.left.alt
-key_key.sophisticatedcore.sort:key.keyboard.unknown
+key_key.sophisticatedcore.sort:key.mouse.middle
 key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.unknown
 key_key.sophisticatedcore.transfer_to_storage:key.keyboard.unknown
 key_key.starcatcher.expand_tournament:key.keyboard.tab

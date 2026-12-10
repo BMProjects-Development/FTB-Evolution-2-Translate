@@ -8,6 +8,10 @@
         "neoforge:ingredient_type": "neoforge:components",
         "items": "nautec:buoyancy_tank",
         "components": {
+          "minecraft:item_name": {
+            "translate": "item.ftb.charged_buoyancy_tank"
+          },
+          "minecraft:enchantment_glint_override": true,
           "minecraft:custom_data": {
             "ftb_flight_core": true
           }

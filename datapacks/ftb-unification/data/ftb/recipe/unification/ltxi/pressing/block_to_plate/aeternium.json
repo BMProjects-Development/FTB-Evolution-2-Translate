@@ -1,0 +1,15 @@
+{
+  "type": "ltxi:pressing",
+  "item_inputs": [
+    {
+      "ingredient": "ftbarmory:aeternium_block"
+    }
+  ],
+  "item_results": [
+    {
+      "count": 9,
+      "id": "ftbarmory:aeternium_plate"
+    }
+  ],
+  "mode": "ltxi:plate_pressing"
+}

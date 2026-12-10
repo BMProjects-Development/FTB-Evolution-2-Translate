@@ -1,0 +1,16 @@
+{
+  "values": {
+    "ftbarmory:adamantite_productivity_upgrade": {
+      "multiplier": 3.2,
+      "comb_blocks": true
+    },
+    "ftbarmory:aeternium_productivity_upgrade": {
+      "multiplier": 3.8,
+      "comb_blocks": true
+    },
+    "ftbarmory:aurichalcum_productivity_upgrade": {
+      "multiplier": 4.5,
+      "comb_blocks": true
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "o": "#c:ender_pearls",
+    "s": "ftbmaterials:dimensional_shard_gem"
+  },
+  "pattern": [
+    "sss",
+    "sos",
+    "sss"
+  ],
+  "result": {
+    "id": "rftoolsbase:infused_enderpearl"
+  }
+}

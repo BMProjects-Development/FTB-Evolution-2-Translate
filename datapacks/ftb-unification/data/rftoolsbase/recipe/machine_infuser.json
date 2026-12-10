@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": "rftoolsbase:machine_frame",
+    "d": "minecraft:diamond",
+    "r": "minecraft:redstone",
+    "s": "ftbmaterials:dimensional_shard_gem"
+  },
+  "pattern": [
+    "srs",
+    "dMd",
+    "srs"
+  ],
+  "result": {
+    "id": "rftoolsbase:machine_infuser"
+  }
+}

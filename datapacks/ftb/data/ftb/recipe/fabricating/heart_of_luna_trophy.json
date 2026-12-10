@@ -37,6 +37,6 @@
       "id": "stellaris:heart_of_luna_trophy"
     }
   ],
-  "ticks": 36000,
+  "ticks": 360,
   "energy_per_tick": 1000000
 }

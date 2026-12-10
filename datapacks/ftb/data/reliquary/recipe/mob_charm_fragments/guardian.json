@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "reliquary:guardian_spike",
+    "S": "minecraft:prismarine_shard",
+    "T": "minecraft:cod"
+  },
+  "pattern": [
+    "PPP",
+    "STS",
+    "PPP"
+  ],
+  "result": {
+    "components": {
+      "reliquary:entity_name": "minecraft:guardian"
+    },
+    "id": "reliquary:mob_charm_fragment"
+  }
+}

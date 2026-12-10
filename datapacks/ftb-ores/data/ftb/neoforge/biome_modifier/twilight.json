@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#twilightforest:in_twilight_forest",
+  "features": [
+    "ftb:twilight/ftb/ore_tin",
+    "ftb:twilight/ftb/ore_tin_small",
+    "ftb:twilight/ftb/ore_lead",
+    "ftb:twilight/ftb/ore_lead_small",
+    "ftb:twilight/ftb/ore_aluminum",
+    "ftb:twilight/ftb/ore_aluminum_small",
+    "ftb:twilight/ftb/ore_nickel",
+    "ftb:twilight/ftb/ore_nickel_small",
+    "ftb:twilight/ftb/ore_silver",
+    "ftb:twilight/ftb/ore_uranium",
+    "ftb:twilight/ftb/ore_iridium",
+    "ftb:twilight/ftb/ore_iridium_buried",
+    "ftb:twilight/ftb/ore_iridium_large",
+    "ftb:twilight/ftb/ore_cinnabar",
+    "ftb:twilight/ftb/titanium_ore",
+    "ftb:twilight/mysticalagriculture/inferium_ore",
+    "ftb:twilight/mysticalagriculture/prosperity_ore",
+    "ftb:twilight/colossal_reactors/ore_boron",
+    "ftb:twilight/colossal_reactors/ore_chromium",
+    "ftb:twilight/evilcraft/ore_dark",
+    "ftb:twilight/xycraft_world/ore_xy_green",
+    "ftb:twilight/xycraft_world/ore_xy_red",
+    "ftb:twilight/xycraft_world/ore_xy_dark",
+    "ftb:twilight/xycraft_world/ore_xy_light",
+    "ftb:twilight/xycraft_world/ore_xy_blue",
+    "ftb:twilight/arsmagicalegacy/chimerite_ore",
+    "ftb:twilight/arsmagicalegacy/topaz_ore",
+    "ftb:twilight/arsmagicalegacy/vinteum_ore",
+    "ftb:twilight/dimresources/dimensional_ore",
+    "ftb:twilight/ltxi/peridotite_ore",
+    "ftb:twilight/nodeworks/celestine_ore",
+    "ftb:twilight/powah/uraninite_ore_poor",
+    "ftb:twilight/powah/uraninite_ore",
+    "ftb:twilight/powah/uraninite_ore_dense"
+  ],
+  "step": "underground_ores"
+}

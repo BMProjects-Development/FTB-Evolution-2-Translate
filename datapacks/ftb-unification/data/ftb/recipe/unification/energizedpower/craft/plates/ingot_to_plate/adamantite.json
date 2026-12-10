@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:tools/hammers",
+    "#c:ingots/adamantite",
+    "#c:ingots/adamantite"
+  ],
+  "result": {
+    "id": "ftbarmory:adamantite_plate"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "ftbic:extruding",
+  "inputs": [
+    {
+      "count": 4,
+      "ingredient": "#c:plates/aurichalcum"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "ftbarmory:aurichalcum_gear"
+      }
+    }
+  ]
+}

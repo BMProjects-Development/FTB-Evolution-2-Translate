@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbarmory"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "twilightforest:clearing",
+    "twilightforest:dense_forest",
+    "twilightforest:dense_mushroom_forest",
+    "twilightforest:enchanted_forest",
+    "twilightforest:firefly_forest",
+    "twilightforest:forest",
+    "twilightforest:lake",
+    "twilightforest:mushroom_forest",
+    "twilightforest:oak_savannah",
+    "twilightforest:spooky_forest",
+    "twilightforest:stream"
+  ],
+  "features": [
+    "ftb:twilight/ftbarmory/ore_adamantite"
+  ],
+  "step": "underground_ores"
+}

@@ -50,7 +50,7 @@
     { "id": "easy_npc:piglin_brute", "required": false },
     { "id": "easy_npc:pillager", "required": false },
     { "id": "easy_npc:skeleton", "required": false },
-    { "id": "easy_npc:skeleton_bogged", "required": false },
+    { "id": "easy_npc:bogged", "required": false },
     { "id": "easy_npc:skeleton_horse", "required": false },
     { "id": "easy_npc:slime", "required": false },
     { "id": "easy_npc:spider", "required": false },

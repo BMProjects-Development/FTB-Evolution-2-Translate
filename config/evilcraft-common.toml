@@ -84,7 +84,7 @@
 		#If the machine should play mob death sounds.
 		mobDeathSounds = true
 		#Custom mob drops. Maps entity names to a loot table resource location. Expects the format entityname|loottable. For example: 'minecraft:pig|minecraft:entities/sheep'
-		mobDrops = []
+		mobDrops = ["minecraft:armadillo|minecraft:gameplay/armadillo_shed"]
 		#The 1/X chance for villagers to drop emeralds. 0 means no drops.
 		villagerDropEmeraldChance = 20
 		#How much mB per tick this furnace should consume for player spirit.

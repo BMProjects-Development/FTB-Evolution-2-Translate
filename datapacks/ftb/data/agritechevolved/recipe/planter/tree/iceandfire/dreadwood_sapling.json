@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    }
+  ],
+  "type": "agritechevolved:tree",
+  "sapling": "iceandfire:dreadwood_sapling",
+  "soils": [
+    "#agritechevolved:tree_soils"
+  ],
+  "drops": [
+    {
+      "item": "iceandfire:dreadwood_log",
+      "min": 2,
+      "max": 6,
+      "chance": 1.0
+    }
+  ]
+}

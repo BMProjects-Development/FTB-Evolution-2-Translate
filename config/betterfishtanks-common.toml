@@ -13,7 +13,7 @@
 	useEntityWaterRendering = false
 	#Automatically deactivates fishtanks and aquariums from other mods by removing their crafting recipes.
 	#Set to false to keep fishtanks and aquariums from other mods craftable.
-	removeOtherModFishtanks = false
+	removeOtherModFishtanks = true
 	#Keywords used to detect fishtank/aquarium items from other mods.
 	#An item is deactivated if its registry path contains one of these keywords (own mod and vanilla are never affected).
 	otherModFishtankKeywords = ["fishtank", "fish_tank", "aquarium", "fishbowl", "fish_bowl"]
@@ -30,6 +30,10 @@
 	allowFishHunting = true
 	#Set to false to prevent pufferfish from blowing up while in a fishtank.
 	allowPufferfishPuffing = true
+	#List of entities that should NOT be added to the Fishtank or be collectable with the Fishbag, even if they are in the catchable list.
+	#Format: string name of the entity or part of it (e.g., "shark", "turtle")
+	#This acts as a temporary blacklist for the current session.
+	blacklistedEntitiesByName = []
 	#List of custom entity types or tags that can be caught with the Fish Bag.
 	#Format for entities: "modid:entity_id" (e.g., "minecraft:cow")
 	#Format for tags: "#modid:tag_id" (e.g., "#minecraft:fishes")
@@ -38,7 +42,3 @@
 	#Format: string name of the entity or part of it (e.g., "shark", "turtle")
 	#Will match if the registry name or display name contains this string.
 	customCatchableEntitiesByName = ["dummy_shark"]
-	#List of entities that should NOT be added to the Fishtank or be collectable with the Fishbag, even if they are in the catchable list.
-	#Format: string name of the entity or part of it (e.g., "shark", "turtle")
-	#This acts as a temporary blacklist for the current session.
-	blacklistedEntitiesByName = []

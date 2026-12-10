@@ -13,6 +13,8 @@ ItemEvents.modifyTooltips(event => {
     event.add('ftb:oil_residue', Text.translate('ftb.tooltip.oil_residue').gray())
     event.add('ftb:blood_vial', Text.translate('ftb.tooltip.blood_vial', ['200']).gray())
 
+    event.add(['ftbmaterials:zinc_raw_ore', 'ftbmaterials:zinc_ingot', 'ftbmaterials:zinc_dust'], Text.translate('ftb.tooltip.ftbmaterials.zinc.source'))
+
     event.add('sfm:printing_press', [
         Text.translate('ftb.tooltip.sfm.printing_press.ink').gray(),
         Text.translate('ftb.tooltip.sfm.printing_press.disenchant').gray()

@@ -6,5 +6,9 @@ submarineHudX = 0.02
 # Default: 0.75
 # Range: 0.0 ~ 1.0
 submarineHudY = 0.75
+#How solid the Sea Scout's hull looks to its pilot during first person free look, from 0 (invisible) to 1 (fully solid)
+# Default: 0.2
+# Range: 0.0 ~ 1.0
+submarineFreeLookHullOpacity = 0.2
 #Determines whether the Diving Suit air bar also shows on Stellaris planets with no air, not only underwater
 showDivingSuitAirInSpace = true

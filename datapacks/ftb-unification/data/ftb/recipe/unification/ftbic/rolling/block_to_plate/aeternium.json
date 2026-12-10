@@ -1,0 +1,16 @@
+{
+  "type": "ftbic:rolling",
+  "inputs": [
+    {
+      "ingredient": "ftbarmory:aeternium_block"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "ftbarmory:aeternium_plate",
+        "count": 9
+      }
+    }
+  ]
+}

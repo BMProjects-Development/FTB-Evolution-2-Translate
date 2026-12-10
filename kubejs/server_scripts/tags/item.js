@@ -85,7 +85,9 @@ const addItemTags = [
       "mysticalagriculture:cinnabar_seeds",
       "mysticalagriculture:dark_gem_seeds",
       "mysticalagriculture:vitae_seeds",
+      "mysticalagriculture:vinteum_seeds",
       "mysticalagriculture:xychorium_seeds",
+      "mysticalagriculture:boron_seeds",
     ],
   },
   {
@@ -125,6 +127,7 @@ const addItemTags = [
       "mysticalagriculture:entro_seeds",
       "mysticalagriculture:fluxite_seeds",
       "mysticalagriculture:moonstone_seeds",
+      "mysticalagriculture:sunstone_seeds",
       "mysticalagriculture:redstone_crystal_seeds",
     ],
   },
@@ -349,7 +352,7 @@ const addItemTags = [
   { tagName: "minecraft:axes", itemIDs: ["hephaestus_tools:broad_axe"] },
   { tagName: "agritechevolved:sand_soils", itemIDs: ["utilitarian:snad", "utilitarian:red_snad"] },
   { tagName: "agritechevolved:soul_sand_soils", itemIDs: ["utilitarian:soul_snad"] },
-    {tagMae: "c:marbles", itemIDs: ["chisel:marble_raw"]}
+    {tagName: "c:marbles", itemIDs: ["chisel:marble_raw"]}
 ];
 // #endregion
 

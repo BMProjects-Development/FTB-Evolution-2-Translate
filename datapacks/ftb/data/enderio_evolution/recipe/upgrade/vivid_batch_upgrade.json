@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "enderio_evolution:vivid_alloy_block",
+    "C": "enderio_evolution:capacitor_vivid",
+    "U": "enderio_evolution:basic_batch_upgrade"
+  },
+  "pattern": [
+    " U ",
+    "UBU",
+    " C "
+  ],
+  "result": {
+    "id": "enderio_evolution:vivid_batch_upgrade"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "ftbevolutioncompanion:fabricating",
+  "ingredients": [
+    { "ingredient": "minecraft:budding_amethyst", "count": 1 },
+    { "ingredient": "#ftb:basic_circuits", "count": 1 },
+    { "ingredient": "geore:black_quartz_block", "count": 1 }
+  ],
+  "results": [
+    { "id": "geore:budding_black_quartz" }
+  ],
+  "ticks": 600,
+  "energy_per_tick": 3333334,
+  "stage": "skyline_unlocked"
+}

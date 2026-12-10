@@ -37,6 +37,7 @@ ItemEvents.entityInteracted((event) => {
   if (!echoId) return;
 
   const keeper = keeperForEcho(echoId);
+  if (!keeper) return;
   if (!waresUnlocked(server, player, keeper)) {
     player.tell(Text.translate("ftb.shopkeeper.locked", [
       Text.translate(keeper.name).color(keeper.color),
@@ -46,6 +47,6 @@ ItemEvents.entityInteracted((event) => {
     return;
   }
 
-  server.runCommandSilent(`execute as ${player.username} run ftbechoes open ${echoId}`);
+  server.runCommandSilent(`execute as ${player.username} run ftbechoes open ${keeper.id}`);
   event.cancel();
 });

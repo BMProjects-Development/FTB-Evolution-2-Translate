@@ -1,0 +1,15 @@
+{
+  "type": "ltxi:pressing",
+  "item_inputs": [
+    {
+      "ingredient": "#c:ingots/aurichalcum"
+    }
+  ],
+  "item_results": [
+    {
+      "count": 1,
+      "id": "ftbarmory:aurichalcum_plate"
+    }
+  ],
+  "mode": "ltxi:plate_pressing"
+}

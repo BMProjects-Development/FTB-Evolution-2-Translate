@@ -53,7 +53,7 @@
       "id": "ftb:abyssal_lens"
     }
   ],
-  "ticks": 1200,
-  "energy_per_tick": 1000000,
+  "ticks": 120,
+  "energy_per_tick": 100000,
   "stage": "ftb_beast_phase2"
 }

@@ -32,7 +32,7 @@
   },
   "formatting": {
     "itemModNameStyle": {
-      "color": "blue",
+      "color": "gold",
       "italic": true
     }
   },
@@ -92,6 +92,7 @@
       "filler": true,
       "manual": true,
       "press": true,
+      "worker": true,
       "grindstone": true
     },
     "beer": {
@@ -129,11 +130,14 @@
     "malisisswitchesreborn": {
       "pulse_duration": true,
       "redstone_state": true,
+      "light_sensor": true,
+      "thunderstorm_sensor": true,
       "motion_sensor_detection_mode": true,
       "switch_state": true,
       "motion_sensor_sound": true,
       "power_level": true,
       "pressure_plate_detection_mode": true,
+      "rain_sensor": true,
       "motion_sensor_detection_shape": true
     },
     "iceandfire": {
@@ -157,17 +161,28 @@
       "energy_pipe_debug": true,
       "extractor_component": true
     },
+    "quantumcubes": {
+      "cube": true
+    },
     "mysticalagradditions": {
       "infused_farmland": true
     },
     "crystalix": {
       "crystalix": true
     },
+    "twilightforest": {
+      "drying_rack": true,
+      "chiseled_bookshelf_spawner": true,
+      "quest_ram_wool": true
+    },
     "stellaris": {
       "proxy_as_main": true,
       "flag_owner": true,
       "oxygen_distributor": true,
       "energy_rate": true
+    },
+    "justenoughcraftingtables": {
+      "station": true
     },
     "ftbic": {
       "cable_tier": true,
@@ -309,7 +324,10 @@
     },
     "applied_oritech": {
       "grid_node_state": true,
-      "pattern_provider": true
+      "core_grid_node_state": true,
+      "pattern_provider": true,
+      "core_auto_return": true,
+      "auto_return": true
     },
     "extrastorage": {
       "crafter": true,
@@ -349,6 +367,7 @@
       "energy_converter": true,
       "osmosis_filter": true,
       "laser_junction": true,
+      "bacterial_enrichment_catalyst": true,
       "laser_crafting_matrix": true,
       "beam_speed": true,
       "prismarine_crystal": true,
@@ -363,6 +382,15 @@
     "hephaestus": {
       "melter_progress": true,
       "smeltery_progress": true
+    },
+    "cakesticklib": {
+      "textual_delay": true
+    },
+    "enderio_conduit_opt": {
+      "conduit_info": true
+    },
+    "witchery": {
+      "cauldron_brew": true
     },
     "arsmagicalegacy": {
       "altar": true,

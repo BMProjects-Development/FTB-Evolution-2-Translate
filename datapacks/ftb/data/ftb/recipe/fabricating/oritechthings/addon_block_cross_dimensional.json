@@ -27,7 +27,7 @@
       "id": "oritechthings:addon_block_cross_dimensional"
     }
   ],
-  "ticks": 800,
+  "ticks": 400,
   "energy_per_tick": 10000,
   "stage": "skyline2_unlocked"
 }

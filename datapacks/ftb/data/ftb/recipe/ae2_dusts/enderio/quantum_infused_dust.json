@@ -1,0 +1,14 @@
+{
+  "type": "enderio:sag_milling",
+  "bonus": "none",
+  "energy": 2400,
+  "input": "advanced_ae:shattered_singularity",
+  "outputs": [
+    {
+      "item": {
+        "count": 1,
+        "id": "advanced_ae:quantum_infused_dust"
+      }
+    }
+  ]
+}

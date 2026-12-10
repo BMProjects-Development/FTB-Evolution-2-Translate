@@ -1,0 +1,16 @@
+{
+  "type": "ftbic:rolling",
+  "inputs": [
+    {
+      "ingredient": "ftbarmory:adamantite_block"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "ftbarmory:adamantite_plate",
+        "count": 9
+      }
+    }
+  ]
+}

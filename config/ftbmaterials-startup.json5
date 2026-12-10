@@ -95,6 +95,7 @@
      * Default: []
      */
     unification_blacklist_items: [
+      "geore:coal_shard",
       "oritech:biosteel_ingot",
       "stellaris:moon_stone_iron_ore",
       "stellaris:moon_titanium_ore",

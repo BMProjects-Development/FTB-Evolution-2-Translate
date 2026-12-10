@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "enderio_evolution:stellar_alloy_block",
+    "N": "enderio_evolution:capacitor_stellar",
+    "U": "enderio_evolution:melodic_batch_upgrade"
+  },
+  "pattern": [
+    " U ",
+    "UBU",
+    " N "
+  ],
+  "result": {
+    "id": "enderio_evolution:stellar_batch_upgrade"
+  }
+}

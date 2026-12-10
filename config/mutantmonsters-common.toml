@@ -29,4 +29,4 @@ mutant_zombie_spawn_weight = 0.05
 #Requires Restart: World
 # Default: 0.05
 # Range: 0.0 ~ 1024.0
-mutant_enderman_spawn_weight = 0.05
+mutant_enderman_spawn_weight = 0.025

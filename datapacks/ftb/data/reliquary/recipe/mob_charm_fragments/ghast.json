@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "minecraft:ghast_tear",
+    "S": "#c:gunpowders",
+    "T": "reliquary:catalyzing_gland"
+  },
+  "pattern": [
+    "PPP",
+    "STS",
+    "PPP"
+  ],
+  "result": {
+    "components": {
+      "reliquary:entity_name": "minecraft:ghast"
+    },
+    "id": "reliquary:mob_charm_fragment"
+  }
+}

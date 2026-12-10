@@ -12,11 +12,19 @@ defaultAllowSubstitutes = false
 defaultAllowFluidSubstitutes = false
 #Item required to craft recursive patterns. Use format: 'namespace:item_name'. Default is 'minecraft:iron_ingot'
 recipeItem = "minecraft:iron_ingot"
-#How many crafting recipes to generate per dependency item. 1 = only the best recipe (recommended). Higher values re-introduce alternative recipes that AE2 may pick instead of the expected one
-# Default: 1
+#Maximum number of distinct recipes published per dependency item (both selection modes). Stock conversions (e.g. block <-> items) rank last and do not count toward this limit
+# Default: 8
 # Range: 1 ~ 64
 maxAlternativesPerItem = 1
 #Ignore recipes that consume their own output (e.g. 'clear settings' / NBT-wipe recipes) when generating dependency patterns
 skipSelfReferentialRecipes = true
 #Recipe ids that are never used for auto-generated patterns. Use an exact id ('modid:recipe_name') or a prefix ending with '*' ('modid:*', 'modid:reset/*')
-recipeBlacklist = ["compressium:andesite/uncraft/*", "compressium:calcite/uncraft/*", "compressium:clay/uncraft/*", "compressium:coal/uncraft/*", "compressium:cobbled_deepslate/uncraft/*", "compressium:cobblestone/uncraft/*", "compressium:copper/uncraft/*", "compressium:deepslate/uncraft/*", "compressium:diamond/uncraft/*", "compressium:diorite/uncraft/*", "compressium:dirt/uncraft/*", "compressium:emerald/uncraft/*", "compressium:endstone/uncraft/*", "compressium:gold/uncraft/*", "compressium:granite/uncraft/*", "compressium:gravel/uncraft/*", "compressium:iron/uncraft/*", "compressium:lapis/uncraft/*", "compressium:netherite/uncraft/*", "compressium:netherrack/uncraft/*", "compressium:quartz/uncraft/*", "compressium:redstone/uncraft/*", "compressium:sand/uncraft/*", "compressium:stone/uncraft/*", "compressium:tuff/uncraft/*"]
+recipeBlacklist = ["connectedglass:vanilla_glass", "compressium:andesite/uncraft/*", "compressium:calcite/uncraft/*", "compressium:clay/uncraft/*", "compressium:coal/uncraft/*", "compressium:cobbled_deepslate/uncraft/*", "compressium:cobblestone/uncraft/*", "compressium:copper/uncraft/*", "compressium:deepslate/uncraft/*", "compressium:diamond/uncraft/*", "compressium:diorite/uncraft/*", "compressium:dirt/uncraft/*", "compressium:emerald/uncraft/*", "compressium:endstone/uncraft/*", "compressium:gold/uncraft/*", "compressium:granite/uncraft/*", "compressium:gravel/uncraft/*", "compressium:iron/uncraft/*", "compressium:lapis/uncraft/*", "compressium:netherite/uncraft/*", "compressium:netherrack/uncraft/*", "compressium:quartz/uncraft/*", "compressium:redstone/uncraft/*", "compressium:sand/uncraft/*", "compressium:stone/uncraft/*", "compressium:tuff/uncraft/*"]
+#Start newly opened pattern encoding terminals in recursive mode. The terminal toggle can override this for the current session. Uses the server setting in multiplayer; existing patterns are not converted.
+defaultRecursiveMode = false
+#Publish valid recipe alternatives for AE2 to check against stock during each crafting calculation. Includes stored block/nugget conversions (ranked after real crafting recipes) without expanding compression chains. At most maxAlternativesPerItem recipes are published per item; when false, only the cost-ranked static selection is used.
+retainRecipeAlternatives = false
+#Publish validated ingredient variants for generated patterns (e.g. accepted log/plank choices). Each variant uses exact item inputs during execution so substitutions cannot consume stock reserved for another dependency. Does not change manually encoded root patterns. When false, generated patterns inherit the parent substitution setting.
+generatedIngredientAlternatives = false
+#Write per-item recipe selection details (selected, rejected and dropped recipes) to the log. Verbose; enable only when diagnosing which recipes are generated
+debugLogging = false

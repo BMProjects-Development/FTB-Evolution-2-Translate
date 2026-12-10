@@ -31,7 +31,7 @@
       "id": "justdirethings:upgrade_flight"
     }
   ],
-  "ticks": 1000,
+  "ticks": 100,
   "energy_per_tick": 20000,
   "stage": "skyline3_unlocked"
 }

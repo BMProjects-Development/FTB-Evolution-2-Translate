@@ -35,7 +35,7 @@
 	penalty_reset_below_floor = true
 
 [logging]
-	#Log items referenced by nutrient/food_hint JSON that are not present in the item registry.
+	#Log items listed in nutrient or food_hint tags whose mod is installed but which do not exist, such as renamed or removed foods.
 	missing_food = false
 	#Log food items that have no nutrient mapping.
 	missing_nutrients = false

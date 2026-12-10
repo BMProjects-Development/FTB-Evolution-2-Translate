@@ -132,3 +132,7 @@
 	# Default: 40
 	# Range: > 1
 	pentagramInBowlInfoTicks = 40
+	#If set, books of binding and items that inherit their spirit name from them are shown with this spirit name in recipe viewers such as JEI.
+	#Set this to the name of your (renamed) Dictionary of Spirits so that e.g. AE2 patterns encoded from JEI ritual recipes match your actual items.
+	#Leave empty to keep the default behaviour of random spirit names.
+	recipeViewerDefaultSpiritName = ""

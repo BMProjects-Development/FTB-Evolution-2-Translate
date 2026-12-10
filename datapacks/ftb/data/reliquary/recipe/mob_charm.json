@@ -1,0 +1,18 @@
+{
+  "type": "reliquary:mob_charm",
+  "category": "misc",
+  "key": {
+    "F": "reliquary:mob_charm_fragment",
+    "L": "#c:leathers",
+    "S": "#c:strings"
+  },
+  "pattern": [
+    "FLF",
+    "FSF",
+    "F F"
+  ],
+  "result": {
+    "id": "reliquary:mob_charm"
+  },
+  "show_notification": false
+}

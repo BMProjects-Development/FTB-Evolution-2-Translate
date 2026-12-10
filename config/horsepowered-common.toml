@@ -60,3 +60,16 @@
 	#The final path speed is the average of the multipliers of every unique floor block the path crosses.
 	#Any block listed here also counts as valid floor, even if its top is not a full block (such as dirt paths).
 	pathSpeedEntries = ["minecraft:grass_block=0.5", "minecraft:dirt=0.5", "minecraft:coarse_dirt=0.5", "minecraft:rooted_dirt=0.5", "minecraft:dirt_path=1.0", "minecraft:packed_ice=2.0"]
+	#Jump strength at which a worker walks at normal speed.
+	#Workers with a higher jump strength walk faster and workers with a lower one walk slower.
+	#Per-mob values can be set with the horsepowered:horse_engine_jump_strength entity type data map.
+	# Default: 0.42
+	# Range: 0.0 ~ 32.0
+	workerJumpSpeedBaseline = 0.42
+	#How much each point of jump strength above or below the baseline changes worker speed.
+	#Worker speed = 1 + (jump strength - baseline) * scale, and never drops below 0.1.
+	#With the defaults a 1.0 jump strength horse walks at about 1.6x. Set to 0 to make every worker walk at the same speed.
+	#This stacks with the path speed from the floor blocks.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	workerJumpSpeedScale = 1.0

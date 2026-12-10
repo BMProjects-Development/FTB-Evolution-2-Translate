@@ -1,0 +1,15 @@
+{
+  "type": "ftbevolutioncompanion:fabricating",
+  "ingredients": [
+    { "ingredient": "minecraft:budding_amethyst", "count": 1 },
+    { "ingredient": "#ftb:basic_circuits", "count": 1 },
+    { "ingredient": "powah:uraninite", "count": 9 },
+    { "ingredient": "justdirethings:eclipsealloy_ingot", "count": 3 }
+  ],
+  "results": [
+    { "id": "geore:budding_uraninite" }
+  ],
+  "ticks": 4000,
+  "energy_per_tick": 50000000,
+  "stage": "skyline_unlocked"
+}

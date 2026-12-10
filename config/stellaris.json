@@ -54,6 +54,9 @@
     "blenderEnergyPerCraft": 150,
     "blenderTicksPerCraft": 60
   },
+  "foodConfig": {
+    "fluidCellWaterPerCan": 100
+  },
   "assistantConfig": {
     "enableAssistant": true
   }

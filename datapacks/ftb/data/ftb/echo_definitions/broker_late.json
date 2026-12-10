@@ -100,6 +100,86 @@
           },
           "cost": 200,
           "max_claims": 2
+        },
+        {
+          "name": "budding_iron",
+          "item": {
+            "id": "geore:budding_iron",
+            "count": 1
+          },
+          "cost": 100,
+          "max_claims": 4,
+          "per_player_max_claims": true
+        },
+        {
+          "name": "budding_copper",
+          "item": {
+            "id": "geore:budding_copper",
+            "count": 1
+          },
+          "cost": 100,
+          "max_claims": 4,
+          "per_player_max_claims": true
+        },
+        {
+          "name": "budding_quartz",
+          "item": {
+            "id": "geore:budding_quartz",
+            "count": 1
+          },
+          "cost": 100,
+          "max_claims": 4,
+          "per_player_max_claims": true
+        },
+        {
+          "name": "budding_redstone",
+          "item": {
+            "id": "geore:budding_redstone",
+            "count": 1
+          },
+          "cost": 100,
+          "max_claims": 4,
+          "per_player_max_claims": true
+        },
+        {
+          "name": "budding_tin",
+          "item": {
+            "id": "geore:budding_tin",
+            "count": 1
+          },
+          "cost": 100,
+          "max_claims": 4,
+          "per_player_max_claims": true
+        },
+        {
+          "name": "budding_silver",
+          "item": {
+            "id": "geore:budding_silver",
+            "count": 1
+          },
+          "cost": 100,
+          "max_claims": 4,
+          "per_player_max_claims": true
+        },
+        {
+          "name": "budding_lead",
+          "item": {
+            "id": "geore:budding_lead",
+            "count": 1
+          },
+          "cost": 100,
+          "max_claims": 4,
+          "per_player_max_claims": true
+        },
+        {
+          "name": "budding_black_quartz",
+          "item": {
+            "id": "geore:budding_black_quartz",
+            "count": 1
+          },
+          "cost": 100,
+          "max_claims": 4,
+          "per_player_max_claims": true
         }
       ]
     }

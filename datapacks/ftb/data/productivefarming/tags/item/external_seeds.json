@@ -26,6 +26,10 @@
       "required": false
     },
     {
+      "id": "mysticalagriculture:fluorite_seeds",
+      "required": false
+    },
+    {
       "id": "mysticalagriculture:iesnium_seeds",
       "required": false
     },
@@ -35,6 +39,14 @@
     },
     {
       "id": "mysticalagriculture:moonstone_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:sunstone_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:vinteum_seeds",
       "required": false
     },
     {
@@ -59,6 +71,10 @@
     },
     {
       "id": "mysticalagriculture:xychorium_seeds",
+      "required": false
+    },
+    {
+      "id": "witchery:garlic",
       "required": false
     }
   ]

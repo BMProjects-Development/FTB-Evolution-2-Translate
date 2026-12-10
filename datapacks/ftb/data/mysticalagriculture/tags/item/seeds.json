@@ -2,63 +2,75 @@
   "replace": false,
   "values": [
     {
-      "id": "mysticalcustomization:chromium_seeds",
+      "id": "mysticalagriculture:boron_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:cinnabar_seeds",
+      "id": "mysticalagriculture:chromium_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:dark_gem_seeds",
+      "id": "mysticalagriculture:cinnabar_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:desh_seeds",
+      "id": "mysticalagriculture:dark_gem_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:entro_seeds",
+      "id": "mysticalagriculture:desh_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:fluxite_seeds",
+      "id": "mysticalagriculture:entro_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:iesnium_seeds",
+      "id": "mysticalagriculture:fluxite_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:kivi_seeds",
+      "id": "mysticalagriculture:iesnium_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:moonstone_seeds",
+      "id": "mysticalagriculture:kivi_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:niobium_seeds",
+      "id": "mysticalagriculture:moonstone_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:oil_seeds",
+      "id": "mysticalagriculture:sunstone_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:redstone_crystal_seeds",
+      "id": "mysticalagriculture:vinteum_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:salt_seeds",
+      "id": "mysticalagriculture:niobium_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:vitae_seeds",
+      "id": "mysticalagriculture:oil_seeds",
       "required": false
     },
     {
-      "id": "mysticalcustomization:xychorium_seeds",
+      "id": "mysticalagriculture:redstone_crystal_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:salt_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:vitae_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:xychorium_seeds",
       "required": false
     }
   ]

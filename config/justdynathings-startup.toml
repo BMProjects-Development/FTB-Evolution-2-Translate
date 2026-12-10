@@ -1,0 +1,21 @@
+#Chisel 3 Compat (Startup)
+[startup_chisels]
+	#Ferricore Chisel Durability
+	# Default: 768
+	# Range: > 1
+	ferricore_chisel_durability = 768
+	#Blazegold Chisel Durability
+	# Default: 1024
+	# Range: > 1
+	blazegold_chisel_durability = 1024
+	#Disable entirely Chisel 3 Compat
+	disable_chisel_compat = false
+
+#Applied Energistics 2 Compat (Startup)
+[startup_ae2]
+	#Disable entirely JDT Wand bounding to access points
+	disable_wand_bound = false
+	#JDT Wand Recharging Timespan
+	# Default: 40
+	# Range: > 1
+	jdt_wands_timespan = 40

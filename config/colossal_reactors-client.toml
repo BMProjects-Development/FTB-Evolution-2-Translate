@@ -3,6 +3,8 @@
 	#When true, reactor rod FILL blockstates are not updated each tick (less lag, no fuel-level animation).
 	#Read from client config in singleplayer/integrated; dedicated servers always update rod visuals. Default: false
 	disable_rod_fill_visual_update = false
+	#Fallback hex color for reactor rod inside fill when fuel JSON has no color. Default: #45c159
+	rod_inside_fallback_color = "#45c159"
 
 #Turbine rotor animation (client rendering only; does not affect RF/steam simulation)
 [turbine]

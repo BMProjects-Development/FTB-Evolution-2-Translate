@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "ingredient": "ftbarmory:adamantite_block"
+  },
+  "result": {
+    "count": 9,
+    "id": "ftbarmory:adamantite_plate"
+  }
+}

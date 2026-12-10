@@ -132,3 +132,29 @@ EntityEvents.death((event) => {
     console.warn("[ftb_events] merchant death handler failed: " + e);
   }
 });
+
+const $LivingEquipmentChangeEvent = Java.loadClass("net.neoforged.neoforge.event.entity.living.LivingEquipmentChangeEvent");
+const $TraderDataComponents = Java.loadClass("net.minecraft.core.component.DataComponents");
+const ALFRED_HEAD_EFFECT = "colorblindness:protanopia";
+
+const isAlfredHead = (stack) => {
+  if (!stack || stack.isEmpty() || stack.id !== "minecraft:player_head") return false;
+  let profile = stack.get($TraderDataComponents.PROFILE);
+  return profile != null && String(profile.name().orElse("")).toLowerCase() === "alfredgg";
+};
+
+NativeEvents.onEvent($LivingEquipmentChangeEvent, (event) => {
+  try {
+    let entity = event.getEntity();
+    if (!entity.isPlayer() || entity.level.isClientSide()) return;
+    if (event.getSlot().name() !== "HEAD") return;
+    if (isAlfredHead(event.getTo())) {
+      EventLib.addEffect(entity, ALFRED_HEAD_EFFECT, -1, 0, false, true);
+    } else if (isAlfredHead(event.getFrom())) {
+      let current = entity.getEffect(ALFRED_HEAD_EFFECT);
+      if (current && current.isInfiniteDuration()) entity.removeEffect(ALFRED_HEAD_EFFECT);
+    }
+  } catch (e) {
+    console.warn("[ftb_events] alfred head effect failed: " + e);
+  }
+});

@@ -625,7 +625,7 @@ resonatorRange = 128
 	# Range: > 0
 	blackHoleTachyonEnergy = 50000
 	#Unstable container base RF storage capacity
-	# Default: 20000000
+	# Default: 50000000
 	# Range: 0 ~ 9223372036854775807
 	schrodingersSafeBaseCapacity = 20000000
 

@@ -21,6 +21,6 @@
       "id": "ftb:adamantite_capacitor"
     }
   ],
-  "ticks": 18000,
-  "energy_per_tick": 1000000
+  "ticks": 1800,
+  "energy_per_tick": 100000
 }

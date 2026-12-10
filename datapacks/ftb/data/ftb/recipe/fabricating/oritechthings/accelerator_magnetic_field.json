@@ -1,3 +1,4 @@
+
 {
   "type": "ftbevolutioncompanion:fabricating",
   "ingredients": [
@@ -23,7 +24,7 @@
       "id": "oritechthings:accelerator_magnetic_field"
     }
   ],
-  "ticks": 600,
+  "ticks": 300,
   "energy_per_tick": 5000,
   "stage": "oritech_atomic_forge"
 }

@@ -278,7 +278,7 @@
 	quarry_capacity = 40000.0
 	# Default: 3.0
 	# Range: 0.0 ~ 100000.0
-	quarry_use = 3.0
+	quarry_use = 32.0
 	# Default: 8
 	# Range: 0 ~ 72000
 	quarry_mine_ticks = 8

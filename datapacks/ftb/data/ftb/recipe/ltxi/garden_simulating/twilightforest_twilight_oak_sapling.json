@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "ltxi:garden_simulating",
+  "craft_time": 300,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "ingredient": "#minecraft:water"
+    }
+  ],
+  "item_inputs": [
+    {
+      "consume_chance": 0.0,
+      "ingredient": "twilightforest:twilight_oak_sapling"
+    }
+  ],
+  "item_results": [
+    {
+      "count": 2,
+      "id": "twilightforest:twilight_oak_sapling"
+    }
+  ],
+  "mode": "ltxi:farming"
+}

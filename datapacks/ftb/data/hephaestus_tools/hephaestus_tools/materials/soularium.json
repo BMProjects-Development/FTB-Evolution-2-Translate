@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    }
+  ],
   "id": "hephaestus_tools:soularium",
   "ingredient": {
     "tag": "c:ingots/soularium"

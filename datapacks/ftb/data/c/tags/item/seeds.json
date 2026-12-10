@@ -14,8 +14,12 @@
     "mysticalagriculture:vitae_seeds",
     "mysticalagriculture:salt_seeds",
     "mysticalagriculture:moonstone_seeds",
+    "mysticalagriculture:sunstone_seeds",
+    "mysticalagriculture:vinteum_seeds",
     "mysticalagriculture:kivi_seeds",
     "mysticalagriculture:entro_seeds",
-    "mysticalagriculture:sculk_seeds"
+    "mysticalagriculture:sculk_seeds",
+    "mysticalagriculture:fluorite_seeds",
+    "mysticalagriculture:boron_seeds"
   ]
 }

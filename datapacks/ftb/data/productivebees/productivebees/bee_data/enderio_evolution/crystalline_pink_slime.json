@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:never"
+    }
+  ],
+  "primaryColor": "#c284b2",
+  "secondaryColor": "#a0538d",
+  "flowerBlock": "enderio_evolution:crystalline_pink_slime_block",
+  "size": 0.9,
+  "selfbreed": true,
+  "description": "productivebees.ingredient.description.only_spawnegg"
+}

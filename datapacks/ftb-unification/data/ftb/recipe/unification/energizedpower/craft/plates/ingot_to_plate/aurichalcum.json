@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:tools/hammers",
+    "#c:ingots/aurichalcum",
+    "#c:ingots/aurichalcum"
+  ],
+  "result": {
+    "id": "ftbarmory:aurichalcum_plate"
+  }
+}

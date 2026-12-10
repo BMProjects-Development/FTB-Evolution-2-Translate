@@ -23,7 +23,7 @@
       "id": "oritechthings:addon_block_efficient_speed_tier_2"
     }
   ],
-  "ticks": 300,
+  "ticks": 150,
   "energy_per_tick": 2000,
   "stage": "oritech_atomic_forge"
 }

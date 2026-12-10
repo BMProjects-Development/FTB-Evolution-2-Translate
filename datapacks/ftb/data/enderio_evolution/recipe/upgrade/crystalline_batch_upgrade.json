@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "enderio_evolution:crystalline_alloy_block",
+    "C": "enderio_evolution:capacitor_crystalline",
+    "U": "enderio_evolution:vivid_batch_upgrade"
+  },
+  "pattern": [
+    " U ",
+    "UBU",
+    " C "
+  ],
+  "result": {
+    "id": "enderio_evolution:crystalline_batch_upgrade"
+  }
+}

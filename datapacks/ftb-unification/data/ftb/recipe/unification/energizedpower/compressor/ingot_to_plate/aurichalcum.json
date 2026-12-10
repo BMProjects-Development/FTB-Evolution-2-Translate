@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "ingredient": "ftbarmory:aurichalcum_ingot"
+  },
+  "result": {
+    "id": "ftbarmory:aurichalcum_plate"
+  }
+}

@@ -140,6 +140,11 @@
 			# Default: 256
 			# Range: 0 ~ 100000
 			maxCallbacksPerKind = 256
+			# Processing Sets one Multi-Processing Handler may own. Raising it lets one
+			# block drive more recipes through the same machines.
+			# Default: 16
+			# Range: 1 ~ 64
+			multiHandlerMaxSets = 16
 
 		# Sandbox controls.
 		# Allow-list for optional Lua standard libraries, deny-list for individual

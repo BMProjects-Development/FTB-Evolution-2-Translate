@@ -1126,8 +1126,12 @@
     },
     {
       icon: {
-        id: "betterfishtanks:fish_bag_item",
+        id: "ftbquests:missing_item",
         count: 1,
+        components: {
+          "ftbquests:missing_item": "betterfishtanks:fish_bag_item",
+          "ftbquests:missing_item_count": 1,
+        },
       },
       x: -3.5,
       y: 1.5,
@@ -1143,8 +1147,12 @@
           id: "36CD4808021A6A6F",
           type: "item",
           item: {
-            id: "betterfishtanks:fish_bag_item",
+            id: "ftbquests:missing_item",
             count: 1,
+            components: {
+              "ftbquests:missing_item": "betterfishtanks:fish_bag_item",
+              "ftbquests:missing_item_count": 1,
+            },
           },
         },
       ],
@@ -1165,8 +1173,12 @@
     },
     {
       icon: {
-        id: "betterfishtanks:fish_tank_block",
+        id: "ftbquests:missing_item",
         count: 1,
+        components: {
+          "ftbquests:missing_item": "betterfishtanks:fish_tank_block",
+          "ftbquests:missing_item_count": 1,
+        },
       },
       x: -3.5,
       y: 2.5,
@@ -1181,8 +1193,12 @@
           id: "7906D162F0E2024A",
           type: "item",
           item: {
-            id: "betterfishtanks:fish_tank_block",
+            id: "ftbquests:missing_item",
             count: 1,
+            components: {
+              "ftbquests:missing_item": "betterfishtanks:fish_tank_block",
+              "ftbquests:missing_item_count": 1,
+            },
           },
         },
       ],
@@ -1203,8 +1219,12 @@
     },
     {
       icon: {
-        id: "betterfishtanks:aquarist_table",
+        id: "ftbquests:missing_item",
         count: 1,
+        components: {
+          "ftbquests:missing_item": "betterfishtanks:aquarist_table",
+          "ftbquests:missing_item_count": 1,
+        },
       },
       x: -2.5,
       y: 2.5,
@@ -1219,8 +1239,12 @@
           id: "262607AF04142DD5",
           type: "item",
           item: {
-            id: "betterfishtanks:aquarist_table",
+            id: "ftbquests:missing_item",
             count: 1,
+            components: {
+              "ftbquests:missing_item": "betterfishtanks:aquarist_table",
+              "ftbquests:missing_item_count": 1,
+            },
           },
         },
       ],

@@ -37,6 +37,6 @@
       "id": "thunderrelics:royal_glaive"
     }
   ],
-  "ticks": 36000,
-  "energy_per_tick": 1000000
+  "ticks": 360,
+  "energy_per_tick": 100000
 }

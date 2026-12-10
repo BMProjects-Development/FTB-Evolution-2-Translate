@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbarmory"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "twilightforest:dark_forest",
+    "twilightforest:dark_forest_center",
+    "twilightforest:fire_swamp"
+  ],
+  "features": [
+    "ftb:twilight/ftbarmory/ore_aeternium"
+  ],
+  "step": "underground_ores"
+}

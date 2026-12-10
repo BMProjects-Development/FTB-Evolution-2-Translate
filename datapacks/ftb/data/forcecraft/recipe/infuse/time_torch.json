@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "forcecraft:time_torch_enabled",
+      "option": "timeTorchEnabled"
+    }
+  ],
+  "type": "forcecraft:infuse",
+  "center": "#forcecraft:valid_items/infuse_torch",
+  "group": "time",
+  "ingredient": "ftb:temporal_core",
+  "output": {
+    "id": "forcecraft:time_torch"
+  },
+  "points": 20,
+  "tier": "2",
+  "time": 200,
+  "upgrade": {
+    "type": "forcecraft:convert"
+  }
+}

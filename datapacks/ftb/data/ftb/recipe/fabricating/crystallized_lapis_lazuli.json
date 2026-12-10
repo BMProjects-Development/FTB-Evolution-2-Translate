@@ -22,6 +22,6 @@
       "count": 32
     }
   ],
-  "ticks": 1200,
-  "energy_per_tick": 150000
+  "ticks": 120,
+  "energy_per_tick": 15000
 }

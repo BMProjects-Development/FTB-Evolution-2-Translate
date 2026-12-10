@@ -1,0 +1,17 @@
+{
+  "type": "ftbevolutioncompanion:fabricating",
+  "ingredients": [
+    { "ingredient": "minecraft:budding_amethyst", "count": 1 },
+    { "ingredient": "#ftb:basic_circuits", "count": 1 },
+    { "ingredient": "justdirethings:celestigem", "count": 3 }
+  ],
+  "fluids": [
+    { "id": "hephaestus:molten_uranium", "amount": 810 }
+  ],
+  "results": [
+    { "id": "geore:budding_uranium" }
+  ],
+  "ticks": 600,
+  "energy_per_tick": 33333334,
+  "stage": "skyline_unlocked"
+}

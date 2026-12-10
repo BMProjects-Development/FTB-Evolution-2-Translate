@@ -4,6 +4,490 @@
     {
       "id": "easy_npc:humanoid",
       "required": false
+    },
+    {
+      "id": "minecraft:horse",
+      "required": false
+    },
+    {
+      "id": "minecraft:donkey",
+      "required": false
+    },
+    {
+      "id": "minecraft:mule",
+      "required": false
+    },
+    {
+      "id": "minecraft:skeleton_horse",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie_horse",
+      "required": false
+    },
+    {
+      "id": "minecraft:camel",
+      "required": false
+    },
+    {
+      "id": "minecraft:camel_husk",
+      "required": false
+    },
+    {
+      "id": "minecraft:llama",
+      "required": false
+    },
+    {
+      "id": "minecraft:trader_llama",
+      "required": false
+    },
+    {
+      "id": "minecraft:pig",
+      "required": false
+    },
+    {
+      "id": "minecraft:strider",
+      "required": false
+    },
+    {
+      "id": "minecraft:happy_ghast",
+      "required": false
+    },
+    {
+      "id": "minecraft:nautilus",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie_nautilus",
+      "required": false
+    },
+    {
+      "id": "minecraft:minecart",
+      "required": false
+    },
+    {
+      "id": "minecraft:oak_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:spruce_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:birch_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:jungle_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:acacia_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:cherry_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:dark_oak_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:pale_oak_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:mangrove_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:bamboo_raft",
+      "required": false
+    },
+    {
+      "id": "kindredspirits:baby_dragon",
+      "required": false
+    },
+    {
+      "id": "kindredspirits:direwolf",
+      "required": false
+    },
+    {
+      "id": "kindredspirits:gremlin",
+      "required": false
+    },
+    {
+      "id": "kindredspirits:mini_player",
+      "required": false
+    },
+    {
+      "id": "kindredspirits:nightfox",
+      "required": false
+    },
+    {
+      "id": "kindredspirits:quokka",
+      "required": false
+    },
+    {
+      "id": "kindredspirits:trex",
+      "required": false
+    },
+    {
+      "id": "iceandfire:fire_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:ice_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:lightning_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragon_multipart",
+      "required": false
+    },
+    {
+      "id": "iceandfire:hippogryph",
+      "required": false
+    },
+    {
+      "id": "iceandfire:hippocampus",
+      "required": false
+    },
+    {
+      "id": "iceandfire:amphithere",
+      "required": false
+    },
+    {
+      "id": "iceandfire:deathworm",
+      "required": false
+    },
+    {
+      "id": "arsmagicalegacy:air_sled",
+      "required": false
+    },
+    {
+      "id": "arsmagicalegacy:witchwood_boat",
+      "required": false
+    },
+    {
+      "id": "auroral:auroral_nautilus",
+      "required": false
+    },
+    {
+      "id": "evilcraft:broom",
+      "required": false
+    },
+    {
+      "id": "witchery:broom",
+      "required": false
+    },
+    {
+      "id": "witchery:alder_boat",
+      "required": false
+    },
+    {
+      "id": "witchery:hawthorn_boat",
+      "required": false
+    },
+    {
+      "id": "witchery:rowan_boat",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:spider_pig",
+      "required": false
+    },
+    {
+      "id": "nautec:submarine",
+      "required": false
+    },
+    {
+      "id": "obsidianboat:obsidianboat",
+      "required": false
+    },
+    {
+      "id": "occultism:chimera_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:otherplanks_boat",
+      "required": false
+    },
+    {
+      "id": "productivebees:bumble_bee",
+      "required": false
+    },
+    {
+      "id": "stellaris:rocket",
+      "required": false
+    },
+    {
+      "id": "stellaris:lander",
+      "required": false
+    },
+    {
+      "id": "stellaris:rover",
+      "required": false
+    },
+    {
+      "id": "stellaris:lunar_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:oak_chest_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:spruce_chest_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:birch_chest_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:jungle_chest_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:acacia_chest_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:cherry_chest_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:dark_oak_chest_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:pale_oak_chest_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:mangrove_chest_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:bamboo_chest_raft",
+      "required": false
+    },
+    {
+      "id": "minecraft:chest_minecart",
+      "required": false
+    },
+    {
+      "id": "minecraft:hopper_minecart",
+      "required": false
+    },
+    {
+      "id": "minecraft:furnace_minecart",
+      "required": false
+    },
+    {
+      "id": "arsmagicalegacy:witchwood_chest_boat",
+      "required": false
+    },
+    {
+      "id": "occultism:otherplanks_chest_boat",
+      "required": false
+    },
+    {
+      "id": "stellaris:lunar_chest_boat",
+      "required": false
+    },
+    {
+      "id": "witchery:alder_chest_boat",
+      "required": false
+    },
+    {
+      "id": "witchery:hawthorn_chest_boat",
+      "required": false
+    },
+    {
+      "id": "witchery:rowan_chest_boat",
+      "required": false
+    },
+    {
+      "id": "lootr:chest_minecart",
+      "required": false
+    },
+    {
+      "id": "starcatcher:tackle_box_boat",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorageinmotion:storage_boat",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorageinmotion:storage_minecart",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorageinmotion:storage_raft",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorageinmotion:chested_horse_with_storage",
+      "required": false
+    },
+    {
+      "id": "energizedpower:battery_box_minecart",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_battery_box_minecart",
+      "required": false
+    },
+    {
+      "id": "energizedpower:elite_battery_box_minecart",
+      "required": false
+    },
+    {
+      "id": "minecraft:wolf",
+      "required": false
+    },
+    {
+      "id": "minecraft:cat",
+      "required": false
+    },
+    {
+      "id": "minecraft:parrot",
+      "required": false
+    },
+    {
+      "id": "minecraft:allay",
+      "required": false
+    },
+    {
+      "id": "iceandfire:cockatrice",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_snow_golem",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:creeper_minion",
+      "required": false
+    },
+    {
+      "id": "auroral:auroral_snowlette",
+      "required": false
+    },
+    {
+      "id": "animalgarden_crocodile:crocodile",
+      "required": false
+    },
+    {
+      "id": "animalgarden_seaotter:seaotter",
+      "required": false
+    },
+    {
+      "id": "witchery:owl",
+      "required": false
+    },
+    {
+      "id": "occultism:bat_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:beaver_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:beholder_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:blacksmith_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:cthulhu_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:deer_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:devil_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:dragon_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:drikwing_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:fairy_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:goat_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:greedy_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:guardian_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:headless_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:mummy_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:shub_niggurath_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:wingnis_familiar",
+      "required": false
+    },
+    {
+      "id": "occultism:demonic_husband",
+      "required": false
+    },
+    {
+      "id": "occultism:demonic_wife",
+      "required": false
+    },
+    {
+      "id": "occultism:foliot",
+      "required": false
+    },
+    {
+      "id": "occultism:djinni",
+      "required": false
+    },
+    {
+      "id": "occultism:afrit",
+      "required": false
+    },
+    {
+      "id": "occultism:marid",
+      "required": false
     }
   ]
 }

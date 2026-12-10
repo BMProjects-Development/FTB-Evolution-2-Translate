@@ -66,3 +66,36 @@ fastLeafDecayRadius = 6
 # Default: 40
 # Range: > 1
 fastLeafDecayMaxDelay = 40
+#How many blocks below a magnet it reaches, both to lift a block and to catch falling and rising blocks.
+# Default: 9
+# Range: 1 ~ 256
+magnetRange = 9
+#Allow using a dye on a shulker to change its color variant.
+shulkerDyeingEnabled = true
+#Enable the Thicc Torch and Critter Curfew spawn blocking module.
+spawnBlockerEnabled = true
+#How far a Thicc Torch keeps hostile mobs away, in blocks. The distance is measured on each axis on its own, so the protected area is a cube: a radius of 64 covers a 129x129x129 box with the torch in the middle.
+# Default: 64
+# Range: > 1
+thiccTorchRadius = 64
+#How far a Critter Curfew keeps non hostile mobs away, in blocks. Measured the same way as the Thicc Torch radius.
+# Default: 64
+# Range: > 1
+critterCurfewRadius = 64
+#Only stop mobs that appear on their own. Leave this on and mob spawners, spawn eggs, breeding and commands keep working inside the radius. Turn it off to stop mob spawners as well.
+spawnBlockerOnlyNaturalSpawns = true
+#Let the Thicc Torch stop the phantoms that come for players who have not slept. Phantoms do not go through the normal spawn check, so they need their own switch.
+thiccTorchBlocksPhantoms = true
+#Let the Thicc Torch stop zombie sieges that would start inside its radius.
+thiccTorchBlocksVillageSieges = true
+#Changes to the list of mobs the Thicc Torch stops. Out of the box it stops every hostile mob, including hostile mobs added by other mods.
+#Write one entity id per entry, with a + in front to also stop that mob or a - in front to let it spawn again.
+#For example "+minecraft:bat" makes the torch stop bats as well, and "-minecraft:creeper" lets creepers spawn inside it again.
+#Entries that are not a valid entity id are written to the log and ignored.
+thiccTorchEntityOverrides = []
+#Changes to the list of mobs the Critter Curfew stops. Out of the box it stops every mob that is not hostile: animals, bats, squid and the like, including ones added by other mods.
+#Same syntax as the Thicc Torch list: "+minecraft:zombie" also stops zombies, "-minecraft:cow" lets cows spawn again.
+#Entries that are not a valid entity id are written to the log and ignored.
+critterCurfewEntityOverrides = []
+#Also stop spawns that another mod has gone out of its way to allow. Only turn this on in a pack where something else forces mobs to spawn inside the radius anyway.
+spawnBlockerAggressiveChecks = false
